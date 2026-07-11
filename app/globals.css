@@ -10,11 +10,11 @@
   --muted: oklch(0.94 0.008 255);
   --muted-foreground: oklch(0.46 0.02 255);
   --border: oklch(0.85 0.014 255);
-  --accent: oklch(0.58 0.19 42);
-  --accent-foreground: oklch(0.99 0.004 255);
+  --accent: oklch(0.52 0.13 174);
+  --accent-foreground: oklch(0.99 0.006 174);
 }
 
-/* Dark theme - blueprint navy, same safety-orange accent */
+/* Dark theme - blueprint navy, aurora teal accent */
 [data-theme='dark'] {
   --background: oklch(0.17 0.026 255);
   --surface: oklch(0.216 0.028 255);
@@ -22,8 +22,8 @@
   --muted: oklch(0.245 0.028 255);
   --muted-foreground: oklch(0.66 0.02 255);
   --border: oklch(0.33 0.032 255);
-  --accent: oklch(0.74 0.17 55);
-  --accent-foreground: oklch(0.15 0.02 255);
+  --accent: oklch(0.78 0.155 174);
+  --accent-foreground: oklch(0.14 0.02 174);
 }
 
 body {
