@@ -1,23 +1,23 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import { Public_Sans, JetBrains_Mono, Big_Shoulders } from "next/font/google";
+import { MotionConfig } from "framer-motion";
 import { LanguageProvider } from "@/lib/i18n";
 import "./globals.css";
 
-const geistSans = Geist({
+const publicSans = Public_Sans({
   variable: "--font-sans",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
+const jetbrainsMono = JetBrains_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
 });
 
-const instrumentSerif = Instrument_Serif({
-  variable: "--font-serif",
+const bigShoulders = Big_Shoulders({
+  variable: "--font-display",
   subsets: ["latin"],
-  weight: ["400"],
-  style: ["normal", "italic"],
+  weight: ["600", "700", "800"],
 });
 
 export const metadata: Metadata = {
@@ -40,15 +40,18 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} antialiased`}
+        className={`${publicSans.variable} ${jetbrainsMono.variable} ${bigShoulders.variable} antialiased`}
       >
         <script
           dangerouslySetInnerHTML={{
             __html: `(function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
           }}
         />
-        <div className="ambient-glow" />
-        <LanguageProvider>{children}</LanguageProvider>
+        <div className="blueprint-grid" />
+        <div className="frame-bar" aria-hidden="true" />
+        <MotionConfig reducedMotion="user">
+          <LanguageProvider>{children}</LanguageProvider>
+        </MotionConfig>
       </body>
     </html>
   );

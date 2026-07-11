@@ -23,20 +23,20 @@ export default function Navigation() {
             initial={{ y: -100, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.6 }}
-            className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-sm border-b border-border"
+            className="fixed top-1 left-0 right-0 z-50 bg-background/90 backdrop-blur-sm border-b border-border"
         >
             <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-                <a href="#" className="font-serif text-2xl italic">
-                    Nattaphonh
+                <a href="#" className="font-display text-2xl font-bold uppercase tracking-tight leading-none">
+                    Nattaphonh<span className="text-accent">.</span>
                 </a>
 
                 <div className="hidden md:flex items-center gap-8">
                     {links.map((link) => (
-                        <a key={link.href} href={link.href} className="text-sm text-muted-foreground link-underline">
+                        <a key={link.href} href={link.href} className="font-mono text-xs uppercase tracking-widest text-muted-foreground link-underline">
                             {link.label}
                         </a>
                     ))}
-                    <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="btn-primary px-5 py-2 text-sm">
+                    <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="btn-primary px-5 py-2.5">
                         {t.nav.resume}
                     </a>
                     <div className="flex items-center gap-1 pl-2 border-l border-border">
@@ -70,7 +70,7 @@ export default function Navigation() {
                                     key={link.href}
                                     href={link.href}
                                     onClick={() => setOpen(false)}
-                                    className="text-muted-foreground"
+                                    className="font-mono text-xs uppercase tracking-widest text-muted-foreground"
                                 >
                                     {link.label}
                                 </a>
@@ -80,7 +80,7 @@ export default function Navigation() {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={() => setOpen(false)}
-                                className="btn-primary px-5 py-2.5 text-sm w-fit"
+                                className="btn-primary px-5 py-2.5 w-fit"
                             >
                                 {t.nav.resume}
                             </a>

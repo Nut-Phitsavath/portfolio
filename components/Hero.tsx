@@ -16,25 +16,25 @@ export default function Hero() {
                             initial={{ opacity: 0, y: 12 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5 }}
-                            className="font-mono text-sm uppercase tracking-widest text-accent mb-6"
+                            className="spec-tag mb-7"
                         >
                             {t.hero.eyebrow}
                         </motion.p>
 
                         <motion.h1
-                            initial={{ opacity: 0, y: 16 }}
+                            initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.6, delay: 0.1 }}
-                            className="font-serif italic text-6xl md:text-8xl leading-[1.05] mb-6"
+                            transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+                            className="font-display uppercase text-6xl md:text-8xl leading-[0.95] tracking-tight mb-6 text-balance"
                         >
-                            Nattaphonh Phitsavath
+                            Nattaphonh<br />Phitsavath
                         </motion.h1>
 
                         <motion.p
                             initial={{ opacity: 0, y: 16 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.6, delay: 0.2 }}
-                            className="text-lg text-muted-foreground max-w-xl mb-10"
+                            transition={{ duration: 0.6, delay: 0.25 }}
+                            className="text-lg text-muted-foreground max-w-xl mb-10 text-pretty"
                         >
                             {t.hero.paragraph}
                         </motion.p>
@@ -42,12 +42,12 @@ export default function Hero() {
                         <motion.div
                             initial={{ opacity: 0, y: 16 }}
                             animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.6, delay: 0.3 }}
+                            transition={{ duration: 0.6, delay: 0.35 }}
                             className="flex flex-wrap items-center gap-4 mb-10"
                         >
                             <a href="#projects" className="btn-primary px-6 py-3 gap-2">
                                 {t.hero.ctaWork}
-                                <ArrowDown size={16} />
+                                <ArrowDown size={14} />
                             </a>
                             <a href="#contact" className="btn-secondary px-6 py-3">
                                 {t.hero.ctaContact}
@@ -57,7 +57,7 @@ export default function Hero() {
                         <motion.div
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
-                            transition={{ duration: 0.6, delay: 0.4 }}
+                            transition={{ duration: 0.6, delay: 0.45 }}
                             className="flex items-center gap-3"
                         >
                             <a
@@ -91,8 +91,8 @@ export default function Hero() {
                     <motion.div
                         initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.6, delay: 0.3 }}
-                        className="card p-6"
+                        transition={{ duration: 0.6, delay: 0.35 }}
+                        className="panel p-6"
                     >
                         <ul className="flex flex-col gap-5">
                             {t.hero.facts.map((fact) => (
