@@ -8,11 +8,13 @@ import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="relative z-10 min-h-screen">
       <Navigation />
       <Hero />
       <About />
+      <div className="hazard" aria-hidden="true" />
       <Projects />
+      <div className="hazard" aria-hidden="true" />
       <Skills />
       <Contact />
       <Footer />

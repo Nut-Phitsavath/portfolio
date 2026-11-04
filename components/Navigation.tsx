@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
@@ -9,7 +9,21 @@ import LangToggle from "./LangToggle";
 
 export default function Navigation() {
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState("");
   const { t } = useLanguage();
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setActive(`#${entry.target.id}`);
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" },
+    );
+    document.querySelectorAll("section[id]").forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
 
   const links = [
     { href: "#about", label: t.nav.about },
@@ -23,14 +37,14 @@ export default function Navigation() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6 }}
-      className="fixed top-1 left-0 right-0 z-50 bg-background/90 backdrop-blur-sm border-b border-border"
+      className="fixed top-1 left-0 right-0 z-50 bg-background border-b border-[var(--neon)] shadow-[0_0_18px_var(--glow-neon)]"
     >
-      <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div className="px-6 md:px-16 py-4 flex items-center justify-between">
         <a
           href="#"
           className="font-display text-2xl font-bold uppercase tracking-tight leading-none"
         >
-          My Portfolio<span className="text-accent">.</span>
+          <span className="neon-tick text-accent">N.</span>Phitsavath
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -38,6 +52,7 @@ export default function Navigation() {
             <a
               key={link.href}
               href={link.href}
+              aria-current={active === link.href ? "true" : undefined}
               className="font-mono text-xs uppercase tracking-widest text-muted-foreground link-underline"
             >
               {link.label}
