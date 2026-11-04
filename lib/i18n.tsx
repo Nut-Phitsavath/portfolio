@@ -35,10 +35,17 @@ const translations = {
             keyFeatures: 'Key features',
             liveDemo: 'Live site',
             viewCode: 'View code',
+            groups: [
+                { id: 'shipped', title: 'Shipped to real users' },
+                { id: 'pending', title: 'Built, next step pending' },
+                { id: 'building', title: 'In progress' },
+                { id: 'personal', title: 'Personal' },
+            ],
             items: [
                 {
                     title: 'Savan Logistics Website',
-                    status: 'Live · Freelance',
+                    group: 'shipped',
+                    status: 'Freelance · Live site',
                     description:
                         "Rebuilt the company website for the operator of Laos's first dry port, as a freelance developer working with a staff member there. Replaced WordPress with Next.js.",
                     features: [
@@ -49,7 +56,8 @@ const translations = {
                 },
                 {
                     title: 'Bottle-Cap Code Giveaway',
-                    status: 'Work project · Completed, used in production',
+                    group: 'shipped',
+                    status: 'Work project · Campaign finished',
                     description:
                         'A giveaway campaign used by real customers: they sign in with OTP, submit codes from bottle caps, and redeem rewards. I built the customer web app and worked on the OCR service that reads codes from cap photos.',
                     features: [
@@ -61,7 +69,8 @@ const translations = {
                 },
                 {
                     title: 'Bar & VIP Club POS',
-                    status: 'Work project · Built, next client phase pending',
+                    group: 'pending',
+                    status: "Work project · Waiting on the client's next phase",
                     description:
                         "A till for a bar and VIP club, built from the owner's 26 requirements. It started from an existing cafe POS and was reworked around tables, rooms, and shifts. One server on the till machine, with other devices connecting over the local network.",
                     features: [
@@ -73,7 +82,8 @@ const translations = {
                 },
                 {
                     title: 'Live Wine Auction',
-                    status: 'Built · Not yet used at an event',
+                    group: 'pending',
+                    status: 'Not yet used at an event',
                     description:
                         'An app for a single-evening wine auction. Guests register beforehand and are checked in at the door, then bid from their phones while an auctioneer runs the room.',
                     features: [
@@ -84,8 +94,9 @@ const translations = {
                     ],
                 },
                 {
-                    title: 'Vientiane Places Map',
-                    status: 'In progress',
+                    title: 'Plugmood',
+                    group: 'building',
+                    status: 'Still being built',
                     description:
                         'A map of places in Vientiane, with a customer app and a shop-owner app. Both are built against a mock API that can be swapped out when the real backend arrives.',
                     features: [
@@ -97,7 +108,8 @@ const translations = {
                 },
                 {
                     title: 'Typing Practice',
-                    status: 'Personal project',
+                    group: 'personal',
+                    status: 'Public code',
                     description:
                         "A Monkeytype-inspired typing trainer with adaptive difficulty, it tracks which words and characters trip you up and weights practice rounds toward your weak spots. Pure HTML/CSS/JS, no framework or build step.",
                     features: [
@@ -122,7 +134,7 @@ const translations = {
         contact: {
             eyebrow: 'Contact',
             heading: "Let's talk",
-            lead: 'Open to junior developer roles and internships. The fastest way to reach me is email.',
+            lead: 'Open to junior developer roles. The fastest way to reach me is email.',
             channels: [{ label: 'Email' }, { label: 'LinkedIn' }, { label: 'GitHub' }, { label: 'Resume' }],
         },
         footer: {
@@ -159,10 +171,17 @@ const translations = {
             keyFeatures: 'ຄຸນສົມບັດຫຼັກ',
             liveDemo: 'ເບິ່ງເວັບໄຊທ໌',
             viewCode: 'ເບິ່ງໂຄ້ດ',
+            groups: [
+                { id: 'shipped', title: 'ສົ່ງມອບໃຫ້ຜູ້ໃຊ້ຈິງແລ້ວ' },
+                { id: 'pending', title: 'ສ້າງແລ້ວ, ລໍຖ້າຂັ້ນຕອນຕໍ່ໄປ' },
+                { id: 'building', title: 'ກຳລັງພັດທະນາ' },
+                { id: 'personal', title: 'ສ່ວນຕົວ' },
+            ],
             items: [
                 {
                     title: 'ເວັບໄຊທ໌ Savan Logistics',
-                    status: 'ໃຊ້ງານຈິງ · ຟຣີແລນຊ໌',
+                    group: 'shipped',
+                    status: 'ຟຣີແລນຊ໌ · ເວັບໄຊທ໌ໃຊ້ງານຢູ່',
                     description:
                         'ສ້າງເວັບໄຊທ໌ບໍລິສັດຂຶ້ນໃໝ່ໃຫ້ຜູ້ດຳເນີນງານທ່າບົກແຫ່ງທຳອິດຂອງລາວ ໃນຖານະນັກພັດທະນາຟຣີແລນຊ໌ ຮ່ວມກັບພະນັກງານຂອງບໍລິສັດ. ປ່ຽນຈາກ WordPress ມາເປັນ Next.js.',
                     features: [
@@ -173,7 +192,8 @@ const translations = {
                 },
                 {
                     title: 'ແຈກລາງວັນດ້ວຍລະຫັດຝາຂວດ',
-                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ສຳເລັດແລ້ວ, ໃຊ້ງານຈິງ',
+                    group: 'shipped',
+                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ແຄມເປນສິ້ນສຸດແລ້ວ',
                     description:
                         'ແຄມເປນແຈກລາງວັນທີ່ລູກຄ້າໃຊ້ງານຈິງ: ເຂົ້າລະບົບດ້ວຍ OTP, ສົ່ງລະຫັດຈາກຝາຂວດ ແລະແລກລາງວັນ. ຂ້ອຍສ້າງເວັບແອັບຝັ່ງລູກຄ້າ ແລະຮ່ວມພັດທະນາບໍລິການ OCR ທີ່ອ່ານລະຫັດຈາກຮູບຝາຂວດ.',
                     features: [
@@ -185,7 +205,8 @@ const translations = {
                 },
                 {
                     title: 'ລະບົບ POS ສຳລັບບາ ແລະ VIP ຄລັບ',
-                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ສ້າງແລ້ວ, ລໍຖ້າວຽກໄລຍະຕໍ່ໄປຈາກລູກຄ້າ',
+                    group: 'pending',
+                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ລໍຖ້າວຽກໄລຍະຕໍ່ໄປຈາກລູກຄ້າ',
                     description:
                         'ລະບົບ POS ສຳລັບບາ ແລະ VIP ຄລັບ ສ້າງຕາມຄວາມຕ້ອງການ 26 ຂໍ້ຂອງເຈົ້າຂອງຮ້ານ. ເລີ່ມຈາກລະບົບ POS ຮ້ານກາເຟທີ່ມີຢູ່ ແລ້ວປັບໃໝ່ໃຫ້ເໝາະກັບໂຕະ, ຫ້ອງ ແລະກະການເຮັດວຽກ. ເຊີບເວີດຽວຢູ່ເຄື່ອງແຄັດເຊຍ ແລະອຸປະກອນອື່ນເຊື່ອມຕໍ່ຜ່ານເຄືອຂ່າຍພາຍໃນ.',
                     features: [
@@ -197,7 +218,8 @@ const translations = {
                 },
                 {
                     title: 'ງານປະມູນວາຍແບບສົດ',
-                    status: 'ສ້າງແລ້ວ · ຍັງບໍ່ທັນໃຊ້ໃນງານຈິງ',
+                    group: 'pending',
+                    status: 'ຍັງບໍ່ທັນໃຊ້ໃນງານຈິງ',
                     description:
                         'ແອັບສຳລັບງານປະມູນວາຍໃນຄ່ຳຄືນດຽວ. ແຂກລົງທະບຽນລ່ວງໜ້າ ແລະເຊັກອິນຢູ່ປະຕູ, ຈາກນັ້ນປະມູນຜ່ານມືຖືຂະນະທີ່ຜູ້ດຳເນີນການປະມູນນຳພາງານ.',
                     features: [
@@ -208,8 +230,9 @@ const translations = {
                     ],
                 },
                 {
-                    title: 'ແຜນທີ່ສະຖານທີ່ໃນວຽງຈັນ',
-                    status: 'ກຳລັງພັດທະນາ',
+                    title: 'ປັກໝຸດ',
+                    group: 'building',
+                    status: 'ຍັງພັດທະນາຢູ່',
                     description:
                         'ແຜນທີ່ສະຖານທີ່ໃນວຽງຈັນ ມີແອັບສຳລັບລູກຄ້າ ແລະແອັບສຳລັບເຈົ້າຂອງຮ້ານ. ທັງສອງແອັບໃຊ້ API ຈຳລອງທີ່ປ່ຽນອອກໄດ້ເມື່ອ backend ຈິງພ້ອມ.',
                     features: [
@@ -221,7 +244,8 @@ const translations = {
                 },
                 {
                     title: 'ຝຶກພິມ',
-                    status: 'ໂຄງການສ່ວນຕົວ',
+                    group: 'personal',
+                    status: 'ໂຄ້ດເປີດເຜີຍ',
                     description:
                         'ໂປຣແກຣມຝຶກພິມທີ່ໄດ້ແຮງບັນດານໃຈຈາກ Monkeytype ພ້ອມລະດັບຄວາມຍາກແບບປັບຕົວໄດ້, ມັນຕິດຕາມຄຳແລະຕົວອັກສອນທີ່ເຮັດໃຫ້ທ່ານພິມຜິດ ແລະປັບນ້ຳໜັກຮອບການຝຶກໄປສູ່ຈຸດອ່ອນຂອງທ່ານ. ໃຊ້ພຽງແຕ່ HTML/CSS/JS ລ້ວນໆ, ບໍ່ມີເຟຣມເວີກຫຼືຂັ້ນຕອນການ build.',
                     features: [
@@ -266,6 +290,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
         const stored = localStorage.getItem('lang');
         if (stored === 'en' || stored === 'lo') setLangState(stored);
     }, []);
+
+    useEffect(() => {
+        document.documentElement.lang = lang;
+    }, [lang]);
 
     const setLang = (l: Lang) => {
         setLangState(l);

@@ -1,23 +1,30 @@
 import type { Metadata } from "next";
-import { Public_Sans, JetBrains_Mono, Big_Shoulders } from "next/font/google";
+import { Barlow, Share_Tech_Mono, Chakra_Petch, Noto_Sans_Lao } from "next/font/google";
 import { MotionConfig } from "framer-motion";
 import { LanguageProvider } from "@/lib/i18n";
 import "./globals.css";
 
-const publicSans = Public_Sans({
+const barlow = Barlow({
   variable: "--font-sans",
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const shareTechMono = Share_Tech_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
+  weight: "400",
 });
 
-const bigShoulders = Big_Shoulders({
+const chakraPetch = Chakra_Petch({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["600", "700", "800"],
+  weight: ["500", "600", "700"],
+});
+
+const notoSansLao = Noto_Sans_Lao({
+  variable: "--font-lao",
+  subsets: ["lao"],
 });
 
 export const metadata: Metadata = {
@@ -40,14 +47,14 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${publicSans.variable} ${jetbrainsMono.variable} ${bigShoulders.variable} antialiased`}
+        className={`${barlow.variable} ${shareTechMono.variable} ${chakraPetch.variable} ${notoSansLao.variable} antialiased`}
       >
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(!t)t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
           }}
         />
-        <div className="blueprint-grid" />
+        <div className="hud-grid" />
         <div className="frame-bar" aria-hidden="true" />
         <MotionConfig reducedMotion="user">
           <LanguageProvider>{children}</LanguageProvider>

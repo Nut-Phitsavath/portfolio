@@ -8,7 +8,15 @@ export default function Hero() {
     const { t } = useLanguage();
 
     return (
-        <section className="min-h-screen flex items-center relative pt-28 pb-16">
+        <section className="min-h-dvh flex items-center relative pt-32 md:pt-28 pb-16 overflow-hidden">
+            <div className="hero-slash" aria-hidden="true">
+                <svg className="absolute inset-0 w-full h-full hidden md:block" fill="none" stroke="currentColor" strokeWidth="1" aria-hidden="true">
+                    <path d="M240 90 H420 L470 140 H900" />
+                    <path d="M170 300 H300 L340 340 H900" />
+                    <path d="M60 620 H260 L320 680 H900" />
+                    <path d="M20 760 H180 L210 790 H900" />
+                </svg>
+            </div>
             <div className="max-w-6xl mx-auto px-6 w-full relative z-10">
                 <div className="grid md:grid-cols-[1.3fr_0.7fr] gap-12 md:gap-16 items-end">
                     <div>
@@ -25,7 +33,7 @@ export default function Hero() {
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-                            className="font-display uppercase text-6xl md:text-8xl leading-[0.95] tracking-tight mb-6 text-balance"
+                            className="glitch-once font-display font-bold uppercase text-accent text-[13.5vw] md:text-[8.2vw] xl:text-[6.5rem] leading-[0.98] tracking-tight mb-6"
                         >
                             Nattaphonh<br />Phitsavath
                         </motion.h1>
@@ -97,10 +105,10 @@ export default function Hero() {
                         <ul className="flex flex-col gap-5">
                             {t.hero.facts.map((fact) => (
                                 <li key={fact.label} className="border-b border-border last:border-0 pb-5 last:pb-0">
-                                    <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-1">
+                                    <p className="font-mono text-xs uppercase tracking-widest text-alert mb-1">
                                         {fact.label}
                                     </p>
-                                    <p className="text-base">{fact.value}</p>
+                                    <p className="font-display font-medium text-lg">{fact.value}</p>
                                 </li>
                             ))}
                         </ul>

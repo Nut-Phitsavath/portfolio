@@ -23,14 +23,14 @@ export default function Navigation() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6 }}
-      className="fixed top-1 left-0 right-0 z-50 bg-background/90 backdrop-blur-sm border-b border-border"
+      className="fixed top-1 left-0 right-0 z-50 bg-background border-b border-border"
     >
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         <a
           href="#"
           className="font-display text-2xl font-bold uppercase tracking-tight leading-none"
         >
-          My Portfolio<span className="text-accent">.</span>
+          <span className="text-accent">N.</span>Phitsavath
         </a>
 
         <div className="hidden md:flex items-center gap-8">
