@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/lib/i18n';
+import SheetHeader from './SheetHeader';
 
 export default function About() {
     const { t } = useLanguage();
@@ -9,6 +10,8 @@ export default function About() {
     return (
         <section id="about" className="py-24 md:py-32 px-6">
             <div className="max-w-6xl mx-auto">
+                <SheetHeader index="02" total="06" label={t.about.eyebrow} />
+
                 <div className="grid md:grid-cols-[0.9fr_1.1fr] gap-12 md:gap-16">
                     <motion.div
                         initial={{ opacity: 0, y: 24 }}
@@ -16,8 +19,7 @@ export default function About() {
                         viewport={{ once: true }}
                         transition={{ duration: 0.6 }}
                     >
-                        <p className="font-mono text-sm uppercase tracking-widest text-accent mb-4">{t.about.eyebrow}</p>
-                        <p className="font-serif italic text-3xl md:text-4xl leading-snug">
+                        <p className="font-display text-3xl md:text-4xl leading-snug text-pretty">
                             {t.about.lead}
                         </p>
                     </motion.div>
@@ -32,10 +34,13 @@ export default function About() {
                         {t.about.focusAreas.map((area, index) => (
                             <div
                                 key={area.title}
-                                className={`py-6 ${index !== 0 ? 'border-t border-border' : 'pt-0'}`}
+                                className={`flex gap-4 py-6 ${index !== 0 ? 'border-t border-border' : 'pt-0'}`}
                             >
-                                <h3 className="text-lg font-medium mb-1">{area.title}</h3>
-                                <p className="text-muted-foreground">{area.description}</p>
+                                <span className="mt-2 w-1.5 h-1.5 shrink-0 bg-accent" aria-hidden="true" />
+                                <div>
+                                    <h3 className="text-lg font-medium mb-1">{area.title}</h3>
+                                    <p className="text-muted-foreground">{area.description}</p>
+                                </div>
                             </div>
                         ))}
                     </motion.div>

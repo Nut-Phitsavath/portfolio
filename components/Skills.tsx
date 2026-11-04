@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/lib/i18n';
+import SheetHeader from './SheetHeader';
 
 const skillLists = [
     ['React', 'Flutter (Dart)', 'React Native', 'HTML & CSS', 'Next.js', 'TypeScript'],
@@ -17,6 +18,8 @@ export default function Skills() {
     return (
         <section id="skills" className="py-24 md:py-32 px-6">
             <div className="max-w-6xl mx-auto">
+                <SheetHeader index="04" total="06" label={t.skills.eyebrow} />
+
                 <motion.div
                     initial={{ opacity: 0, y: 24 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -24,8 +27,7 @@ export default function Skills() {
                     transition={{ duration: 0.6 }}
                     className="mb-12 max-w-2xl"
                 >
-                    <p className="font-mono text-sm uppercase tracking-widest text-accent mb-4">{t.skills.eyebrow}</p>
-                    <h2 className="font-serif italic text-4xl md:text-5xl">
+                    <h2 className="font-display uppercase text-4xl md:text-5xl tracking-tight">
                         {t.skills.heading}
                     </h2>
                 </motion.div>
@@ -38,14 +40,14 @@ export default function Skills() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.4, delay: categoryIndex * 0.08 }}
-                            className="card p-6"
+                            className="panel p-6"
                         >
                             <h3 className="font-mono text-xs uppercase tracking-widest text-muted-foreground mb-4">
                                 {category.title}
                             </h3>
-                            <div className="flex flex-wrap gap-2">
+                            <div className="flex flex-wrap gap-x-4 gap-y-2">
                                 {category.skills.map((skill) => (
-                                    <span key={skill} className="tag px-3 py-1.5 text-sm">
+                                    <span key={skill} className="spec-tag">
                                         {skill}
                                     </span>
                                 ))}
