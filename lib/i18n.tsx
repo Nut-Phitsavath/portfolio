@@ -31,24 +31,73 @@ const translations = {
         projects: {
             eyebrow: 'Projects',
             heading: 'Featured work',
-            subheading: 'A couple of recent projects showing how I approach building and shipping software.',
+            subheading: 'Recent work, and where each project stands today.',
             keyFeatures: 'Key features',
-            liveDemo: 'Live demo',
+            liveDemo: 'Live site',
             viewCode: 'View code',
             items: [
                 {
-                    title: 'AI-Powered Smart POS System',
+                    title: 'Savan Logistics Website',
+                    status: 'Live · Freelance',
                     description:
-                        'A POS system for hardware stores. Handles sales, inventory, and customer orders. Integrated AI to recommend products based on items in the cart, and helps analyze sales and recommend actions on the dashboard.',
+                        "Rebuilt the company website for the operator of Laos's first dry port, as a freelance developer working with a staff member there. Replaced WordPress with Next.js.",
                     features: [
-                        'Manage inventory and stock levels',
-                        'Sales dashboard with analytics',
-                        'Multiple payment methods (cash/card)',
-                        'AI product recommendations',
+                        'Rebuilt all 16 pages, removing the need for a paid theme licence',
+                        'The hosting has no Node.js, so the site is built as plain static files',
+                        'Local post editor that creates an upload with only the changed files',
+                    ],
+                },
+                {
+                    title: 'Bottle-Cap Code Giveaway',
+                    status: 'Work project · Completed, used in production',
+                    description:
+                        'A giveaway campaign used by real customers: they sign in with OTP, submit codes from bottle caps, and redeem rewards. I built the customer web app and worked on the OCR service that reads codes from cap photos.',
+                    features: [
+                        'OTP sign-in, including links opened from Messenger',
+                        'Code submission, leaderboard, and reward redemption',
+                        'Cap-reading pipeline with OpenCV and EasyOCR',
+                        "Fixed iOS keyboard and login bugs in Messenger's browser",
+                    ],
+                },
+                {
+                    title: 'Bar & VIP Club POS',
+                    status: 'Work project · Built, next client phase pending',
+                    description:
+                        "A till for a bar and VIP club, built from the owner's 26 requirements. It started from an existing cafe POS and was reworked around tables, rooms, and shifts. One server on the till machine, with other devices connecting over the local network.",
+                    features: [
+                        'Floor plan with live table states',
+                        'Split bills and several payment methods on one bill',
+                        'Bills in baht with a kip line, plus bank or OnePay QR',
+                        'Rounds printed to bar and kitchen, Z-report at shift close',
+                    ],
+                },
+                {
+                    title: 'Live Wine Auction',
+                    status: 'Built · Not yet used at an event',
+                    description:
+                        'An app for a single-evening wine auction. Guests register beforehand and are checked in at the door, then bid from their phones while an auctioneer runs the room.',
+                    features: [
+                        'Registration with a personal ticket link',
+                        'Door check-in screen for staff',
+                        'Live bidding from phones',
+                        'Projector screen showing the current price',
+                    ],
+                },
+                {
+                    title: 'Vientiane Places Map',
+                    status: 'In progress',
+                    description:
+                        'A map of places in Vientiane, with a customer app and a shop-owner app. Both are built against a mock API that can be swapped out when the real backend arrives.',
+                    features: [
+                        'Map with place pages and comments',
+                        'Stamp cards that customers collect at shops',
+                        'Owners manage their shop and photos, and scan stamps',
+                        'Browser tests covering the loop across both apps',
                     ],
                 },
                 {
                     title: 'Typing Practice',
+                    status: 'Personal project',
                     description:
                         "A Monkeytype-inspired typing trainer with adaptive difficulty, it tracks which words and characters trip you up and weights practice rounds toward your weak spots. Pure HTML/CSS/JS, no framework or build step.",
                     features: [
@@ -106,24 +155,73 @@ const translations = {
         projects: {
             eyebrow: 'ໂຄງການ',
             heading: 'ຜົນງານເດັ່ນ',
-            subheading: 'ໂຄງການບໍ່ດົນມານີ້ສອງສາມອັນທີ່ສະແດງໃຫ້ເຫັນວິທີການສ້າງແລະສົ່ງມອບຊອບແວຂອງຂ້ອຍ.',
+            subheading: 'ຜົນງານທີ່ຜ່ານມາ ພ້ອມສະຖານະປັດຈຸບັນຂອງແຕ່ລະໂຄງການ.',
             keyFeatures: 'ຄຸນສົມບັດຫຼັກ',
-            liveDemo: 'ເດໂມສົດ',
+            liveDemo: 'ເບິ່ງເວັບໄຊທ໌',
             viewCode: 'ເບິ່ງໂຄ້ດ',
             items: [
                 {
-                    title: 'ລະບົບ POS ອັດສະລິຍະດ້ວຍ AI',
+                    title: 'ເວັບໄຊທ໌ Savan Logistics',
+                    status: 'ໃຊ້ງານຈິງ · ຟຣີແລນຊ໌',
                     description:
-                        'ລະບົບ POS ສຳລັບຮ້ານຂາຍອຸປະກອນຮາດແວ. ຈັດການການຂາຍ, ສິນຄ້າຄົງຄັງ, ແລະຄຳສັ່ງຊື້ຂອງລູກຄ້າ. ນຳໃຊ້ AI ເພື່ອແນະນຳສິນຄ້າໂດຍອີງໃສ່ລາຍການໃນກະຕ່າ, ພ້ອມທັງຊ່ວຍວິເຄາະຍອດຂາຍແລະແນະນຳການດຳເນີນການຢູ່ໜ້າແດັຊບອດ.',
+                        'ສ້າງເວັບໄຊທ໌ບໍລິສັດຂຶ້ນໃໝ່ໃຫ້ຜູ້ດຳເນີນງານທ່າບົກແຫ່ງທຳອິດຂອງລາວ ໃນຖານະນັກພັດທະນາຟຣີແລນຊ໌ ຮ່ວມກັບພະນັກງານຂອງບໍລິສັດ. ປ່ຽນຈາກ WordPress ມາເປັນ Next.js.',
                     features: [
-                        'ຈັດການສິນຄ້າຄົງຄັງແລະລະດັບສະຕັອກ',
-                        'ແດັຊບອດຍອດຂາຍພ້ອມການວິເຄາະ',
-                        'ຫຼາຍຊ່ອງທາງການຊຳລະເງິນ (ເງິນສົດ/ບັດ)',
-                        'ການແນະນຳສິນຄ້າດ້ວຍ AI',
+                        'ສ້າງຄືນທັງ 16 ໜ້າ ໂດຍບໍ່ຕ້ອງເສຍຄ່າໃບອະນຸຍາດ theme',
+                        'ໂຮສຕິງບໍ່ມີ Node.js ຈຶ່ງສ້າງເວັບໄຊທ໌ເປັນໄຟລ໌ static ທັງໝົດ',
+                        'ຕົວແກ້ໄຂບົດຄວາມໃນເຄື່ອງ ທີ່ສ້າງໄຟລ໌ອັບໂຫຼດສະເພາະສ່ວນທີ່ປ່ຽນ',
+                    ],
+                },
+                {
+                    title: 'ແຈກລາງວັນດ້ວຍລະຫັດຝາຂວດ',
+                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ສຳເລັດແລ້ວ, ໃຊ້ງານຈິງ',
+                    description:
+                        'ແຄມເປນແຈກລາງວັນທີ່ລູກຄ້າໃຊ້ງານຈິງ: ເຂົ້າລະບົບດ້ວຍ OTP, ສົ່ງລະຫັດຈາກຝາຂວດ ແລະແລກລາງວັນ. ຂ້ອຍສ້າງເວັບແອັບຝັ່ງລູກຄ້າ ແລະຮ່ວມພັດທະນາບໍລິການ OCR ທີ່ອ່ານລະຫັດຈາກຮູບຝາຂວດ.',
+                    features: [
+                        'ເຂົ້າລະບົບດ້ວຍ OTP ລວມທັງລິ້ງທີ່ເປີດຈາກ Messenger',
+                        'ສົ່ງລະຫັດ, ຕາຕະລາງຄະແນນ ແລະການແລກລາງວັນ',
+                        'ຂັ້ນຕອນອ່ານຝາຂວດດ້ວຍ OpenCV ແລະ EasyOCR',
+                        'ແກ້ບັນຫາແປ້ນພິມ iOS ແລະການເຂົ້າລະບົບໃນບຣາວເຊີຂອງ Messenger',
+                    ],
+                },
+                {
+                    title: 'ລະບົບ POS ສຳລັບບາ ແລະ VIP ຄລັບ',
+                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ສ້າງແລ້ວ, ລໍຖ້າວຽກໄລຍະຕໍ່ໄປຈາກລູກຄ້າ',
+                    description:
+                        'ລະບົບ POS ສຳລັບບາ ແລະ VIP ຄລັບ ສ້າງຕາມຄວາມຕ້ອງການ 26 ຂໍ້ຂອງເຈົ້າຂອງຮ້ານ. ເລີ່ມຈາກລະບົບ POS ຮ້ານກາເຟທີ່ມີຢູ່ ແລ້ວປັບໃໝ່ໃຫ້ເໝາະກັບໂຕະ, ຫ້ອງ ແລະກະການເຮັດວຽກ. ເຊີບເວີດຽວຢູ່ເຄື່ອງແຄັດເຊຍ ແລະອຸປະກອນອື່ນເຊື່ອມຕໍ່ຜ່ານເຄືອຂ່າຍພາຍໃນ.',
+                    features: [
+                        'ແຜນຜັງໂຕະທີ່ສະແດງສະຖານະແບບສົດ',
+                        'ແຍກບິນ ແລະຊຳລະຫຼາຍຊ່ອງທາງໃນບິນດຽວ',
+                        'ບິນເປັນເງິນບາດພ້ອມແຖວເງິນກີບ ແລະ QR ຂອງທະນາຄານ ຫຼື OnePay',
+                        'ພິມອໍເດີໄປບາ ແລະຄົວ, ລາຍງານ Z ຕອນປິດກະ',
+                    ],
+                },
+                {
+                    title: 'ງານປະມູນວາຍແບບສົດ',
+                    status: 'ສ້າງແລ້ວ · ຍັງບໍ່ທັນໃຊ້ໃນງານຈິງ',
+                    description:
+                        'ແອັບສຳລັບງານປະມູນວາຍໃນຄ່ຳຄືນດຽວ. ແຂກລົງທະບຽນລ່ວງໜ້າ ແລະເຊັກອິນຢູ່ປະຕູ, ຈາກນັ້ນປະມູນຜ່ານມືຖືຂະນະທີ່ຜູ້ດຳເນີນການປະມູນນຳພາງານ.',
+                    features: [
+                        'ລົງທະບຽນພ້ອມລິ້ງປີ້ສ່ວນຕົວ',
+                        'ໜ້າຈໍເຊັກອິນຢູ່ປະຕູສຳລັບພະນັກງານ',
+                        'ປະມູນແບບສົດຜ່ານມືຖື',
+                        'ໜ້າຈໍໂປຣເຈັກເຕີສະແດງລາຄາປັດຈຸບັນ',
+                    ],
+                },
+                {
+                    title: 'ແຜນທີ່ສະຖານທີ່ໃນວຽງຈັນ',
+                    status: 'ກຳລັງພັດທະນາ',
+                    description:
+                        'ແຜນທີ່ສະຖານທີ່ໃນວຽງຈັນ ມີແອັບສຳລັບລູກຄ້າ ແລະແອັບສຳລັບເຈົ້າຂອງຮ້ານ. ທັງສອງແອັບໃຊ້ API ຈຳລອງທີ່ປ່ຽນອອກໄດ້ເມື່ອ backend ຈິງພ້ອມ.',
+                    features: [
+                        'ແຜນທີ່ພ້ອມໜ້າສະຖານທີ່ ແລະຄຳເຫັນ',
+                        'ບັດສະສົມສະແຕັມທີ່ລູກຄ້າສະສົມຕາມຮ້ານ',
+                        'ເຈົ້າຂອງຮ້ານຈັດການຮ້ານ ແລະຮູບພາບ, ພ້ອມສະແກນສະແຕັມ',
+                        'ການທົດສອບໃນບຣາວເຊີທີ່ຄອບຄຸມການເຮັດວຽກຂອງທັງສອງແອັບ',
                     ],
                 },
                 {
                     title: 'ຝຶກພິມ',
+                    status: 'ໂຄງການສ່ວນຕົວ',
                     description:
                         'ໂປຣແກຣມຝຶກພິມທີ່ໄດ້ແຮງບັນດານໃຈຈາກ Monkeytype ພ້ອມລະດັບຄວາມຍາກແບບປັບຕົວໄດ້, ມັນຕິດຕາມຄຳແລະຕົວອັກສອນທີ່ເຮັດໃຫ້ທ່ານພິມຜິດ ແລະປັບນ້ຳໜັກຮອບການຝຶກໄປສູ່ຈຸດອ່ອນຂອງທ່ານ. ໃຊ້ພຽງແຕ່ HTML/CSS/JS ລ້ວນໆ, ບໍ່ມີເຟຣມເວີກຫຼືຂັ້ນຕອນການ build.',
                     features: [

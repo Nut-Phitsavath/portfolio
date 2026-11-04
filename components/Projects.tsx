@@ -7,8 +7,20 @@ import SheetHeader from './SheetHeader';
 
 const projectMeta = [
     {
-        techStack: ["Next.js", "TypeScript", "Prisma", "Turso DB", "Tailwind CSS"],
-        githubUrl: "https://github.com/Nut-Phitsavath/ai-integrated-pos-system",
+        techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+        liveUrl: "https://www.savanlogistics.com/",
+    },
+    {
+        techStack: ["Next.js", "TypeScript", "TanStack Query", "FastAPI", "OpenCV", "EasyOCR", "Docker"],
+    },
+    {
+        techStack: ["Next.js", "TypeScript", "Prisma", "SQLite"],
+    },
+    {
+        techStack: ["Next.js", "TypeScript", "PostgreSQL", "Docker"],
+    },
+    {
+        techStack: ["Next.js", "TypeScript", "MapLibre", "Vitest", "Playwright"],
     },
     {
         techStack: ["HTML", "CSS", "JavaScript"],
@@ -52,7 +64,7 @@ export default function Projects() {
                             className="panel p-8 flex flex-col"
                         >
                             <p className="font-mono text-xs uppercase tracking-widest text-accent mb-3">
-                                No. {String(index + 1).padStart(2, '0')}
+                                No. {String(index + 1).padStart(2, '0')} · {project.status}
                             </p>
 
                             <h3 className="font-display uppercase text-2xl tracking-tight mb-3">
@@ -97,15 +109,17 @@ export default function Projects() {
                                         {t.projects.liveDemo}
                                     </a>
                                 )}
-                                <a
-                                    href={project.githubUrl}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="btn-secondary flex items-center gap-2 px-5 py-2.5"
-                                >
-                                    <Github size={14} />
-                                    {t.projects.viewCode}
-                                </a>
+                                {project.githubUrl && (
+                                    <a
+                                        href={project.githubUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="btn-secondary flex items-center gap-2 px-5 py-2.5"
+                                    >
+                                        <Github size={14} />
+                                        {t.projects.viewCode}
+                                    </a>
+                                )}
                             </div>
                         </motion.div>
                     ))}
