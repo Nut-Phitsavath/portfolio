@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Barlow, Share_Tech_Mono, Chakra_Petch, Noto_Sans_Lao } from "next/font/google";
 import { MotionConfig } from "framer-motion";
 import { LanguageProvider } from "@/lib/i18n";
+import DataRain from "@/components/DataRain";
 import "./globals.css";
 
 const barlow = Barlow({
@@ -51,10 +52,19 @@ export default function RootLayout({
       >
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
+            __html: `(function(){var r=document.documentElement;try{r.setAttribute('data-theme',localStorage.getItem('theme')||'dark');if(sessionStorage.getItem('booted'))r.classList.add('skip-boot');sessionStorage.setItem('booted','1');}catch(e){}})();`,
           }}
         />
-        <div className="hud-grid" />
+        <div className="boot" aria-hidden="true">
+          <p>{"// Jacking in"}</p>
+          <p>{"> Loading N.Phitsavath.sys"}</p>
+          <p>{"> 1C 55 7A BD E9 FF"}</p>
+          <p>{"> Access granted"}</p>
+          <div className="boot-bar" />
+        </div>
+        <div className="hud-grid" aria-hidden="true" />
+        <DataRain />
+        <div className="crt" aria-hidden="true" />
         <div className="frame-bar" aria-hidden="true" />
         <MotionConfig reducedMotion="user">
           <LanguageProvider>{children}</LanguageProvider>
