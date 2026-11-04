@@ -44,7 +44,7 @@ export default function Navigation() {
             </a>
           ))}
           <a
-            href="/resume.pdf"
+            href="resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary px-5 py-2.5"
@@ -88,7 +88,7 @@ export default function Navigation() {
                 </a>
               ))}
               <a
-                href="/resume.pdf"
+                href="resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setOpen(false)}

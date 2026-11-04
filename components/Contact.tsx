@@ -9,7 +9,7 @@ const channelMeta = [
     { value: 'n.phitsavath@gmail.com', href: 'mailto:n.phitsavath@gmail.com', icon: Mail },
     { value: 'nattaphonh-phitsavath', href: 'https://www.linkedin.com/in/nattaphonh-phitsavath-68149b353/', icon: Linkedin },
     { value: 'Nut-Phitsavath', href: 'https://github.com/Nut-Phitsavath', icon: Github },
-    { value: 'Download PDF', href: '/resume.pdf', icon: FileText },
+    { value: 'Download PDF', href: 'resume.pdf', icon: FileText },
 ];
 
 export default function Contact() {
