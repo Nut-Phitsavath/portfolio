@@ -10,7 +10,7 @@ const translations = {
         hero: {
             eyebrow: 'Junior Software Developer',
             paragraph:
-                "I build mobile and web applications with React, Flutter, and modern frontend tooling, and I'm comfortable working with SQL-backed systems and data analysis. Fresh out of a business-to-software transition, looking for a team to learn from.",
+                "A junior software developer with a strong interest in business and technology. I build web and mobile apps with React, Next.js and Flutter, and I'm eager to keep learning in a collaborative team.",
             ctaWork: 'View my work',
             ctaContact: 'Get in touch',
             facts: [
@@ -21,7 +21,7 @@ const translations = {
         },
         about: {
             eyebrow: 'About',
-            lead: 'A fresh graduate moving from business into software development, learning by shipping real, working projects.',
+            lead: 'A business graduate turned developer, eager to apply problem-solving skills and open to opportunities that offer personal and professional growth.',
             focusAreas: [
                 { title: 'Mobile & web', description: 'Cross-platform apps with Flutter and React / React Native.' },
                 { title: 'Data & databases', description: 'SQL database design, data mining, and analysis.' },
@@ -43,28 +43,41 @@ const translations = {
             ],
             items: [
                 {
-                    title: 'Savan Logistics Website',
-                    group: 'shipped',
-                    status: 'Freelance · Live site',
-                    description:
-                        "Rebuilt the company website for the operator of Laos's first dry port, as a freelance developer working with a staff member there. Replaced WordPress with Next.js.",
-                    features: [
-                        'Rebuilt all 16 pages, removing the need for a paid theme licence',
-                        'The hosting has no Node.js, so the site is built as plain static files',
-                        'Local post editor that creates an upload with only the changed files',
-                    ],
-                },
-                {
                     title: 'Bottle-Cap Code Giveaway',
                     group: 'shipped',
                     status: 'Work project · Campaign finished',
                     description:
-                        'A giveaway campaign used by real customers: they sign in with OTP, submit codes from bottle caps, and redeem rewards. I built the customer web app and worked on the OCR service that reads codes from cap photos.',
+                        'A giveaway campaign used by real customers: they sign in with OTP, submit codes from bottle caps, and redeem rewards. I led the customer-facing web app and improved the OCR that reads codes from cap photos.',
                     features: [
                         'OTP sign-in, including links opened from Messenger',
                         'Code submission, leaderboard, and reward redemption',
-                        'Cap-reading pipeline with OpenCV and EasyOCR',
+                        'OCR picks the sharpest frames from a scan and votes on each character',
                         "Fixed iOS keyboard and login bugs in Messenger's browser",
+                    ],
+                },
+                {
+                    title: 'Cafe POS',
+                    group: 'shipped',
+                    status: 'Freelance · Improvements to a system in use',
+                    description:
+                        'Improvements to a cafe till system that is already in use. I fixed how it handles money and made updates safe for the live till.',
+                    features: [
+                        'The server recomputes prices, promotions, points and tax',
+                        'Orders linked to shifts, with no cancelling from a closed shift',
+                        "Backups, and updates that can't overwrite the real data",
+                        'Removed an unprotected data-wipe endpoint',
+                    ],
+                },
+                {
+                    title: 'Logistics Company Website',
+                    group: 'shipped',
+                    status: 'Freelance · Live site',
+                    description:
+                        "Rebuilt a logistics company's website as a freelance developer, replacing WordPress with Next.js, then handed it over for the company to run.",
+                    features: [
+                        'Rebuilt all 16 pages, removing the need for a paid theme licence',
+                        'The hosting has no Node.js, so the site is built as plain static files',
+                        'Local post editor that creates an upload with only the changed files',
                     ],
                 },
                 {
@@ -133,7 +146,7 @@ const translations = {
         hero: {
             eyebrow: 'ນັກພັດທະນາຊອບແວລະດັບຈູນິເນຍ',
             paragraph:
-                'ຂ້ອຍພັດທະນາແອັບມືຖືແລະເວັບໄຊທ໌ດ້ວຍ React, Flutter, ແລະເຄື່ອງມືພັດທະນາ frontend ທີ່ທັນສະໄໝ, ພ້ອມທັງມີຄວາມຖະນັດໃນລະບົບຖານຂໍ້ມູນ SQL ແລະການວິເຄາະຂໍ້ມູນ. ຫາກໍ່ປ່ຽນສາຍຈາກທຸລະກິດມາສູ່ການພັດທະນາຊອບແວ, ກຳລັງຊອກຫາທີມທີ່ຈະໄດ້ຮຽນຮູ້ນຳ.',
+                'ນັກພັດທະນາຊອບແວລະດັບຈູນິເນຍ ທີ່ມີຄວາມສົນໃຈດ້ານທຸລະກິດ ແລະເທັກໂນໂລຢີ. ຂ້ອຍພັດທະນາແອັບເວັບ ແລະມືຖືດ້ວຍ React, Next.js ແລະ Flutter, ແລະພ້ອມຮຽນຮູ້ຕໍ່ໄປໃນທີມທີ່ເຮັດວຽກຮ່ວມກັນ.',
             ctaWork: 'ເບິ່ງຜົນງານຂອງຂ້ອຍ',
             ctaContact: 'ຕິດຕໍ່ຂ້ອຍ',
             facts: [
@@ -144,7 +157,7 @@ const translations = {
         },
         about: {
             eyebrow: 'ກ່ຽວກັບ',
-            lead: 'ນັກສຶກສາຈົບໃໝ່ທີ່ກຳລັງປ່ຽນສາຍຈາກທຸລະກິດມາສູ່ການພັດທະນາຊອບແວ, ຮຽນຮູ້ໂດຍການສ້າງໂຄງການທີ່ໃຊ້ງານໄດ້ຈິງ.',
+            lead: 'ຈົບການສຶກສາດ້ານທຸລະກິດ ແລະປ່ຽນມາເປັນນັກພັດທະນາ, ພ້ອມນຳໃຊ້ທັກສະການແກ້ໄຂບັນຫາ ແລະເປີດຮັບໂອກາດທີ່ຊ່ວຍໃຫ້ເຕີບໂຕທັງດ້ານສ່ວນຕົວ ແລະວິຊາຊີບ.',
             focusAreas: [
                 { title: 'ມືຖື ແລະ ເວັບ', description: 'ແອັບຂ້າມແພລດຟອມດ້ວຍ Flutter ແລະ React / React Native.' },
                 { title: 'ຂໍ້ມູນ ແລະ ຖານຂໍ້ມູນ', description: 'ການອອກແບບຖານຂໍ້ມູນ SQL, ການຂຸດຄົ້ນຂໍ້ມູນ, ແລະການວິເຄາະ.' },
@@ -166,28 +179,41 @@ const translations = {
             ],
             items: [
                 {
-                    title: 'ເວັບໄຊທ໌ Savan Logistics',
-                    group: 'shipped',
-                    status: 'ຟຣີແລນຊ໌ · ເວັບໄຊທ໌ໃຊ້ງານຢູ່',
-                    description:
-                        'ສ້າງເວັບໄຊທ໌ບໍລິສັດຂຶ້ນໃໝ່ໃຫ້ຜູ້ດຳເນີນງານທ່າບົກແຫ່ງທຳອິດຂອງລາວ ໃນຖານະນັກພັດທະນາຟຣີແລນຊ໌ ຮ່ວມກັບພະນັກງານຂອງບໍລິສັດ. ປ່ຽນຈາກ WordPress ມາເປັນ Next.js.',
-                    features: [
-                        'ສ້າງຄືນທັງ 16 ໜ້າ ໂດຍບໍ່ຕ້ອງເສຍຄ່າໃບອະນຸຍາດ theme',
-                        'ໂຮສຕິງບໍ່ມີ Node.js ຈຶ່ງສ້າງເວັບໄຊທ໌ເປັນໄຟລ໌ static ທັງໝົດ',
-                        'ຕົວແກ້ໄຂບົດຄວາມໃນເຄື່ອງ ທີ່ສ້າງໄຟລ໌ອັບໂຫຼດສະເພາະສ່ວນທີ່ປ່ຽນ',
-                    ],
-                },
-                {
                     title: 'ແຈກລາງວັນດ້ວຍລະຫັດຝາຂວດ',
                     group: 'shipped',
                     status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ແຄມເປນສິ້ນສຸດແລ້ວ',
                     description:
-                        'ແຄມເປນແຈກລາງວັນທີ່ລູກຄ້າໃຊ້ງານຈິງ: ເຂົ້າລະບົບດ້ວຍ OTP, ສົ່ງລະຫັດຈາກຝາຂວດ ແລະແລກລາງວັນ. ຂ້ອຍສ້າງເວັບແອັບຝັ່ງລູກຄ້າ ແລະຮ່ວມພັດທະນາບໍລິການ OCR ທີ່ອ່ານລະຫັດຈາກຮູບຝາຂວດ.',
+                        'ແຄມເປນແຈກລາງວັນທີ່ລູກຄ້າໃຊ້ງານຈິງ: ເຂົ້າລະບົບດ້ວຍ OTP, ສົ່ງລະຫັດຈາກຝາຂວດ ແລະແລກລາງວັນ. ຂ້ອຍນຳພາການພັດທະນາເວັບແອັບຝັ່ງລູກຄ້າ ແລະປັບປຸງ OCR ທີ່ອ່ານລະຫັດຈາກຮູບຝາຂວດ.',
                     features: [
                         'ເຂົ້າລະບົບດ້ວຍ OTP ລວມທັງລິ້ງທີ່ເປີດຈາກ Messenger',
                         'ສົ່ງລະຫັດ, ຕາຕະລາງຄະແນນ ແລະການແລກລາງວັນ',
-                        'ຂັ້ນຕອນອ່ານຝາຂວດດ້ວຍ OpenCV ແລະ EasyOCR',
+                        'OCR ເລືອກພາບທີ່ຄົມຊັດທີ່ສຸດຈາກການສະແກນ ແລະໂຫວດຕົວອັກສອນແຕ່ລະໂຕ',
                         'ແກ້ບັນຫາແປ້ນພິມ iOS ແລະການເຂົ້າລະບົບໃນບຣາວເຊີຂອງ Messenger',
+                    ],
+                },
+                {
+                    title: 'ລະບົບ POS ຮ້ານກາເຟ',
+                    group: 'shipped',
+                    status: 'ຟຣີແລນຊ໌ · ປັບປຸງລະບົບທີ່ໃຊ້ງານຢູ່',
+                    description:
+                        'ປັບປຸງລະບົບ POS ຮ້ານກາເຟທີ່ມີການໃຊ້ງານຢູ່ແລ້ວ. ຂ້ອຍແກ້ໄຂວິທີຈັດການເງິນ ແລະເຮັດໃຫ້ການອັບເດດປອດໄພສຳລັບເຄື່ອງທີ່ໃຊ້ງານຈິງ.',
+                    features: [
+                        'ເຊີບເວີຄິດໄລ່ລາຄາ, ໂປຣໂມຊັນ, ຄະແນນ ແລະພາສີຄືນໃໝ່',
+                        'ອໍເດີຜູກກັບກະການເຮັດວຽກ ແລະຍົກເລີກອໍເດີຈາກກະທີ່ປິດແລ້ວບໍ່ໄດ້',
+                        'ສຳຮອງຂໍ້ມູນ ແລະການອັບເດດທີ່ບໍ່ທັບຂໍ້ມູນຈິງ',
+                        'ປິດຊ່ອງທາງລຶບຂໍ້ມູນທີ່ບໍ່ມີການປ້ອງກັນ',
+                    ],
+                },
+                {
+                    title: 'ເວັບໄຊທ໌ບໍລິສັດໂລຈິສຕິກ',
+                    group: 'shipped',
+                    status: 'ຟຣີແລນຊ໌ · ເວັບໄຊທ໌ໃຊ້ງານຢູ່',
+                    description:
+                        'ສ້າງເວັບໄຊທ໌ຂອງບໍລິສັດໂລຈິສຕິກຂຶ້ນໃໝ່ ໃນຖານະນັກພັດທະນາຟຣີແລນຊ໌. ປ່ຽນຈາກ WordPress ມາເປັນ Next.js ແລ້ວສົ່ງມອບໃຫ້ບໍລິສັດດູແລເອງ.',
+                    features: [
+                        'ສ້າງຄືນທັງ 16 ໜ້າ ໂດຍບໍ່ຕ້ອງເສຍຄ່າໃບອະນຸຍາດ theme',
+                        'ໂຮສຕິງບໍ່ມີ Node.js ຈຶ່ງສ້າງເວັບໄຊທ໌ເປັນໄຟລ໌ static ທັງໝົດ',
+                        'ຕົວແກ້ໄຂບົດຄວາມໃນເຄື່ອງ ທີ່ສ້າງໄຟລ໌ອັບໂຫຼດສະເພາະສ່ວນທີ່ປ່ຽນ',
                     ],
                 },
                 {

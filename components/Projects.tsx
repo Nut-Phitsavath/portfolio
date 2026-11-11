@@ -9,11 +9,14 @@ import Decrypt from './Decrypt';
 
 const projectMeta = [
     {
-        techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-        liveUrl: "https://www.savanlogistics.com/",
+        techStack: ["Next.js", "TypeScript", "TanStack Query", "FastAPI", "OpenCV", "PaddleOCR", "Docker"],
     },
     {
-        techStack: ["Next.js", "TypeScript", "TanStack Query", "FastAPI", "OpenCV", "EasyOCR", "Docker"],
+        techStack: ["Next.js", "TypeScript", "Prisma", "SQLite"],
+    },
+    {
+        // No live link while the company name is held back
+        techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     },
     {
         techStack: ["Next.js", "TypeScript", "Prisma", "SQLite"],
