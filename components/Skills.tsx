@@ -9,7 +9,7 @@ const skillLists = [
     ['React', 'Flutter (Dart)', 'React Native', 'HTML & CSS', 'Next.js', 'TypeScript'],
     ['Python', 'FastAPI', 'SQL', 'Database design', 'Docker'],
     ['Excel', 'Tableau', 'Google Analytics'],
-    ['Git & GitHub', 'Tailwind CSS', 'Figma'],
+    ['Git & GitHub', 'Tailwind CSS'],
 ];
 
 // The hex codes from the game's hacking matrix. Decoration, not skill ratings.

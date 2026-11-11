@@ -81,29 +81,16 @@ const translations = {
                     ],
                 },
                 {
-                    title: 'Live Wine Auction',
-                    group: 'pending',
-                    status: 'Not yet used at an event',
-                    description:
-                        'An app for a single-evening wine auction. Guests register beforehand and are checked in at the door, then bid from their phones while an auctioneer runs the room.',
-                    features: [
-                        'Registration with a personal ticket link',
-                        'Door check-in screen for staff',
-                        'Live bidding from phones',
-                        'Projector screen showing the current price',
-                    ],
-                },
-                {
-                    title: 'Plugmood',
+                    title: 'Hotel Management System',
                     group: 'building',
-                    status: 'Still being built',
+                    status: 'Work project · In progress',
                     description:
-                        'A map of places in Vientiane, with a customer app and a shop-owner app. Both are built against a mock API that can be swapped out when the real backend arrives.',
+                        'A management system for small hotels, built as a product each hotel installs: bookings, check-in and check-out, bills, room status and housekeeping. It runs on the front-desk computer, so the desk keeps working when the internet is down. Lao and English.',
                     features: [
-                        'Map with place pages and comments',
-                        'Stamp cards that customers collect at shops',
-                        'Owners manage their shop and photos, and scan stamps',
-                        'Browser tests covering the loop across both apps',
+                        'Bookings that can never sell the same room twice',
+                        'Check-in, check-out and key card records, with bills in kip and other currencies',
+                        'Housekeeping on staff phones, with an inspection step',
+                        'Guest QR page for services, plus shifts and day close',
                     ],
                 },
                 {
@@ -134,7 +121,7 @@ const translations = {
         contact: {
             eyebrow: 'Contact',
             heading: "Let's talk",
-            lead: 'Open to junior developer roles. The fastest way to reach me is email.',
+            lead: 'Open to junior developer roles.',
             channels: [{ label: 'Email' }, { label: 'LinkedIn' }, { label: 'GitHub' }, { label: 'Resume' }],
         },
         footer: {
@@ -217,29 +204,16 @@ const translations = {
                     ],
                 },
                 {
-                    title: 'ງານປະມູນວາຍແບບສົດ',
-                    group: 'pending',
-                    status: 'ຍັງບໍ່ທັນໃຊ້ໃນງານຈິງ',
-                    description:
-                        'ແອັບສຳລັບງານປະມູນວາຍໃນຄ່ຳຄືນດຽວ. ແຂກລົງທະບຽນລ່ວງໜ້າ ແລະເຊັກອິນຢູ່ປະຕູ, ຈາກນັ້ນປະມູນຜ່ານມືຖືຂະນະທີ່ຜູ້ດຳເນີນການປະມູນນຳພາງານ.',
-                    features: [
-                        'ລົງທະບຽນພ້ອມລິ້ງປີ້ສ່ວນຕົວ',
-                        'ໜ້າຈໍເຊັກອິນຢູ່ປະຕູສຳລັບພະນັກງານ',
-                        'ປະມູນແບບສົດຜ່ານມືຖື',
-                        'ໜ້າຈໍໂປຣເຈັກເຕີສະແດງລາຄາປັດຈຸບັນ',
-                    ],
-                },
-                {
-                    title: 'ປັກໝຸດ',
+                    title: 'ລະບົບຈັດການໂຮງແຮມ',
                     group: 'building',
-                    status: 'ຍັງພັດທະນາຢູ່',
+                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ກຳລັງພັດທະນາ',
                     description:
-                        'ແຜນທີ່ສະຖານທີ່ໃນວຽງຈັນ ມີແອັບສຳລັບລູກຄ້າ ແລະແອັບສຳລັບເຈົ້າຂອງຮ້ານ. ທັງສອງແອັບໃຊ້ API ຈຳລອງທີ່ປ່ຽນອອກໄດ້ເມື່ອ backend ຈິງພ້ອມ.',
+                        'ລະບົບຈັດການສຳລັບໂຮງແຮມຂະໜາດນ້ອຍ ສ້າງເປັນຜະລິດຕະພັນທີ່ແຕ່ລະໂຮງແຮມຕິດຕັ້ງໄດ້: ການຈອງ, ເຊັກອິນ ແລະເຊັກເອົາ, ບິນ, ສະຖານະຫ້ອງ ແລະວຽກແມ່ບ້ານ. ເຮັດວຽກຢູ່ຄອມພິວເຕີເຄົາເຕີຕ້ອນຮັບ ຈຶ່ງໃຊ້ງານໄດ້ເຖິງວ່າອິນເຕີເນັດຈະຂາດ. ມີພາສາລາວ ແລະອັງກິດ.',
                     features: [
-                        'ແຜນທີ່ພ້ອມໜ້າສະຖານທີ່ ແລະຄຳເຫັນ',
-                        'ບັດສະສົມສະແຕັມທີ່ລູກຄ້າສະສົມຕາມຮ້ານ',
-                        'ເຈົ້າຂອງຮ້ານຈັດການຮ້ານ ແລະຮູບພາບ, ພ້ອມສະແກນສະແຕັມ',
-                        'ການທົດສອບໃນບຣາວເຊີທີ່ຄອບຄຸມການເຮັດວຽກຂອງທັງສອງແອັບ',
+                        'ການຈອງທີ່ບໍ່ສາມາດຂາຍຫ້ອງດຽວກັນຊ້ຳສອງເທື່ອ',
+                        'ເຊັກອິນ, ເຊັກເອົາ ແລະບັນທຶກບັດກະແຈ, ບິນເປັນເງິນກີບ ແລະສະກຸນເງິນອື່ນ',
+                        'ວຽກແມ່ບ້ານຜ່ານມືຖືພະນັກງານ ພ້ອມຂັ້ນຕອນກວດຫ້ອງ',
+                        'ໜ້າ QR ສຳລັບແຂກສັ່ງບໍລິການ, ພ້ອມກະການເຮັດວຽກ ແລະການປິດວັນ',
                     ],
                 },
                 {
@@ -270,7 +244,7 @@ const translations = {
         contact: {
             eyebrow: 'ຕິດຕໍ່',
             heading: 'ມາລົມກັນ',
-            lead: 'ເປີດຮັບຕຳແໜ່ງນັກພັດທະນາລະດັບຈູນິເນຍ ແລະການຝຶກງານ. ວິທີທີ່ໄວທີ່ສຸດໃນການຕິດຕໍ່ຂ້ອຍແມ່ນອີເມວ.',
+            lead: 'ເປີດຮັບຕຳແໜ່ງນັກພັດທະນາລະດັບຈູນິເນຍ.',
             channels: [{ label: 'ອີເມວ' }, { label: 'LinkedIn' }, { label: 'GitHub' }, { label: 'ຊີວະປະຫວັດ' }],
         },
         footer: {
