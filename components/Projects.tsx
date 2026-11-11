@@ -19,10 +19,7 @@ const projectMeta = [
         techStack: ["Next.js", "TypeScript", "Prisma", "SQLite"],
     },
     {
-        techStack: ["Next.js", "TypeScript", "PostgreSQL", "Docker"],
-    },
-    {
-        techStack: ["Next.js", "TypeScript", "MapLibre", "Vitest", "Playwright"],
+        techStack: ["Next.js", "TypeScript", "Prisma", "SQLite"],
     },
     {
         techStack: ["HTML", "CSS", "JavaScript"],
@@ -68,7 +65,7 @@ export default function Projects() {
                 <ul className="flex flex-col gap-2">
                     {project.features.map((feature) => (
                         <li key={feature} className="text-sm flex items-start gap-2.5">
-                            {/* Plugmood is unfinished, so its features stay unticked */}
+                            {/* Projects still in progress keep their features unticked */}
                             {project.group === 'building'
                                 ? <Square size={14} className="mt-1 shrink-0 text-alert" aria-hidden="true" />
                                 : <Check size={14} className="mt-1 shrink-0 text-signal" aria-hidden="true" />}

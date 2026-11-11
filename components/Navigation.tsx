@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useLanguage } from "@/lib/i18n";
-import ThemeToggle from "./ThemeToggle";
 import LangToggle from "./LangToggle";
 
 export default function Navigation() {
@@ -68,7 +67,6 @@ export default function Navigation() {
           </a>
           <div className="flex items-center gap-1 pl-2 border-l border-border">
             <LangToggle />
-            <ThemeToggle />
           </div>
         </div>
 
@@ -113,7 +111,6 @@ export default function Navigation() {
               </a>
               <div className="flex items-center gap-3 pt-2 border-t border-border">
                 <LangToggle />
-                <ThemeToggle />
               </div>
             </div>
           </motion.div>

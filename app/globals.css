@@ -2,9 +2,8 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Design system - full Night City. Default theme: night; light theme and .zone-poster: yellow poster. */
-:root,
-[data-theme='light'] .zone-poster {
+/* Design system - full Night City. Page: night; .zone-poster: yellow poster. */
+:root {
   --background: #07070c;
   --surface: #101018;
   --foreground: #f5f3e7;
@@ -26,8 +25,7 @@
   --cut: 16px;
 }
 
-[data-theme='light'],
-:root:not([data-theme='light']) .zone-poster {
+.zone-poster {
   --background: #fcee0a;
   --surface: #fff7a3;
   --foreground: #07070c;
@@ -134,10 +132,6 @@ body {
     linear-gradient(color-mix(in srgb, var(--border) 28%, transparent) 1px, transparent 1px),
     linear-gradient(90deg, color-mix(in srgb, var(--border) 28%, transparent) 1px, transparent 1px);
   background-size: 96px 96px;
-}
-
-[data-theme='light'] .hud-grid {
-  opacity: 0.3;
 }
 
 .data-rain {
@@ -453,11 +447,6 @@ h2.font-display {
   color: #fff4f4;
   text-shadow: 0 0 6px var(--neon), 0 0 18px var(--neon), 0 0 42px var(--glow-neon);
   animation: neon-flicker 7s steps(1) infinite;
-}
-
-[data-theme='light'] .neon-sign {
-  color: var(--neon);
-  text-shadow: none;
 }
 
 .neon-tick {

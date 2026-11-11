@@ -52,7 +52,7 @@ export default function RootLayout({
       >
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){var r=document.documentElement;try{r.setAttribute('data-theme',localStorage.getItem('theme')||'dark');if(sessionStorage.getItem('booted'))r.classList.add('skip-boot');sessionStorage.setItem('booted','1');}catch(e){}})();`,
+            __html: `(function(){var r=document.documentElement;try{if(sessionStorage.getItem('booted'))r.classList.add('skip-boot');sessionStorage.setItem('booted','1');}catch(e){}})();`,
           }}
         />
         <div className="boot" aria-hidden="true">
