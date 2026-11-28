@@ -107,6 +107,19 @@ const translations = {
                     ],
                 },
                 {
+                    title: 'Element to Claude',
+                    group: 'personal',
+                    status: 'Personal project · On the VS Code Marketplace',
+                    description:
+                        "A VS Code and Cursor extension for working with Claude Code on web apps. Click an element on your running localhost page and Claude gets the exact source lines behind it: no screenshots, no describing which button you mean. Alt+click opens its text or a CSS value, selected, for small edits without the AI.",
+                    features: [
+                        "Maps a clicked element to its JSX line through React's debug data and source maps, including Next.js Server Components",
+                        'Finds where a shared component\'s text is set (tag="New" in the parent) and the CSS rule behind the element',
+                        'A local proxy adds the picker to any dev server with no project changes, and blocks requests from other websites',
+                        '73 unit tests, plus end-to-end tests in headless Chrome on Vite and Next.js apps',
+                    ],
+                },
+                {
                     title: 'Typing Practice',
                     group: 'personal',
                     status: 'Public code',
@@ -240,6 +253,19 @@ const translations = {
                         'ເຊັກອິນ, ເຊັກເອົາ ແລະບັນທຶກບັດກະແຈ, ບິນເປັນເງິນກີບ ແລະສະກຸນເງິນອື່ນ',
                         'ວຽກແມ່ບ້ານຜ່ານມືຖືພະນັກງານ ພ້ອມຂັ້ນຕອນກວດຫ້ອງ',
                         'ໜ້າ QR ສຳລັບແຂກສັ່ງບໍລິການ, ພ້ອມກະການເຮັດວຽກ ແລະການປິດວັນ',
+                    ],
+                },
+                {
+                    title: 'Element to Claude',
+                    group: 'personal',
+                    status: 'ໂຄງການສ່ວນຕົວ · ຢູ່ໃນ VS Code Marketplace',
+                    description:
+                        'ສ່ວນເສີມສຳລັບ VS Code ແລະ Cursor ເພື່ອໃຊ້ Claude Code ກັບເວັບແອັບ. ຄລິກອົງປະກອບໃນໜ້າເວັບ localhost ທີ່ກຳລັງແລ່ນຢູ່ ແລ້ວ Claude ຈະໄດ້ຮັບແຖວໂຄ້ດທີ່ແນ່ນອນຂອງມັນ ໂດຍບໍ່ຕ້ອງແຄັບໜ້າຈໍ ຫຼືອະທິບາຍວ່າໝາຍເຖິງປຸ່ມໃດ. Alt+click ຈະເປີດຂໍ້ຄວາມ ຫຼືຄ່າ CSS ຂອງມັນໃຫ້ພ້ອມແກ້ ສຳລັບການແກ້ໄຂນ້ອຍໆໂດຍບໍ່ຕ້ອງໃຊ້ AI.',
+                    features: [
+                        'ຊອກຫາແຖວ JSX ຂອງອົງປະກອບທີ່ຄລິກ ຜ່ານຂໍ້ມູນ debug ຂອງ React ແລະ source map ລວມທັງ Next.js Server Components',
+                        'ຊອກຫາບ່ອນທີ່ກຳນົດຂໍ້ຄວາມຂອງ component ທີ່ໃຊ້ຮ່ວມກັນ (tag="New" ໃນ component ແມ່) ແລະກົດ CSS ຂອງອົງປະກອບ',
+                        'Proxy ໃນເຄື່ອງໃສ່ຕົວເລືອກໃຫ້ dev server ໃດກໍໄດ້ ໂດຍບໍ່ຕ້ອງແກ້ໂຄງການ ແລະບລັອກຄຳຂໍຈາກເວັບໄຊທ໌ອື່ນ',
+                        'Unit test 73 ອັນ ແລະ end-to-end test ໃນ Chrome ແບບ headless ກັບແອັບ Vite ແລະ Next.js',
                     ],
                 },
                 {
