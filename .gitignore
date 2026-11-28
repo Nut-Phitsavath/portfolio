@@ -48,3 +48,6 @@ next-env.d.ts
 
 # docs (spec/plan working files)
 /docs
+
+# local cache of the impeccable design check
+.impeccable/hook.cache.json
