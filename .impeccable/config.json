@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "docs/resume.html"
+        ],
+        "createdAt": "2026-11-11T14:08:04.562Z",
+        "reason": "Claude: only hit is #b0b0ad, the dark-theme muted text on the dark desk #1a1a1c (about 8:1); the detector paired it with the white paper sheet it never sits on"
+      }
+    ]
+  }
+}

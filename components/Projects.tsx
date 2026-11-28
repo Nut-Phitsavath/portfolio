@@ -25,6 +25,11 @@ const projectMeta = [
         techStack: ["Next.js", "TypeScript", "Prisma", "SQLite"],
     },
     {
+        techStack: ["JavaScript", "Node.js", "VS Code API", "React", "Source maps", "Chrome DevTools Protocol"],
+        liveUrl: "https://marketplace.visualstudio.com/items?itemName=nut-phitsavath.element-to-claude",
+        githubUrl: "https://github.com/Nut-Phitsavath/element-to-claude",
+    },
+    {
         techStack: ["HTML", "CSS", "JavaScript"],
         liveUrl: "https://nut-phitsavath.github.io/typing-practice/",
         githubUrl: "https://github.com/Nut-Phitsavath/typing-practice",
