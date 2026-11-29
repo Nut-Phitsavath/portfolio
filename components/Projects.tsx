@@ -34,6 +34,11 @@ const projectMeta = [
         liveUrl: "https://nut-phitsavath.github.io/typing-practice/",
         githubUrl: "https://github.com/Nut-Phitsavath/typing-practice",
     },
+    {
+        techStack: ["Vite", "TypeScript", "Three.js", "Google Apps Script", "GitHub Actions", "Cloudflare Pages"],
+        liveUrl: "https://sketch-wall.pages.dev",
+        githubUrl: "https://github.com/Nut-Phitsavath/sketch-wall",
+    },
 ];
 
 // Game journal labels, shown beside the plain translated title in every language.
