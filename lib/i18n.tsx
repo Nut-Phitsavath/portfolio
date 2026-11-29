@@ -132,6 +132,19 @@ const translations = {
                         'On-screen keyboard with finger-position highlighting',
                     ],
                 },
+                {
+                    title: 'Sketch Wall',
+                    group: 'personal',
+                    status: 'Personal project · Live',
+                    description:
+                        'A personal site that hangs every sketch I draw on a 3D gallery wall, in the order I drew them. I upload a photo to Google Drive and it shows up on the wall within a few minutes. Hosted free on Cloudflare Pages.',
+                    features: [
+                        'Photos uploaded to Google Drive (iPhone HEIC works) reach the wall through a Google Apps Script and a GitHub Action',
+                        'Month view with a calendar of drawing days',
+                        'Full-size viewer with zoom',
+                        'GitHub-style activity chart',
+                    ],
+                },
             ],
         },
         skills: {
@@ -279,6 +292,19 @@ const translations = {
                         'ການປັບນ້ຳໜັກອັດຕະໂນມັດເພື່ອຝຶກຊ້ຳຄຳ ແລະປຸ່ມທີ່ທ່ານອ່ອນ',
                         'ສະຖິຕິ WPM, ຄວາມແມ່ນຍຳ, ແລະຄວາມສະໝ່ຳສະເໝີແບບສົດ',
                         'ແປ້ນພິມເທິງໜ້າຈໍພ້ອມການເນັ້ນຕຳແໜ່ງນິ້ວມື',
+                    ],
+                },
+                {
+                    title: 'Sketch Wall',
+                    group: 'personal',
+                    status: 'ໂຄງການສ່ວນຕົວ · ເປີດໃຊ້ແລ້ວ',
+                    description:
+                        'ເວັບໄຊທ໌ສ່ວນຕົວທີ່ແຂວນທຸກຮູບແຕ້ມຂອງຂ້ອຍໄວ້ເທິງຝາຫ້ອງສະແດງ 3D ຕາມລຳດັບທີ່ແຕ້ມ. ອັບໂຫຼດຮູບໃສ່ Google Drive ແລ້ວມັນຈະຂຶ້ນເທິງຝາພາຍໃນບໍ່ເທົ່າໃດນາທີ. ໂຮສຟຣີຢູ່ Cloudflare Pages.',
+                    features: [
+                        'ຮູບທີ່ອັບໂຫຼດໃສ່ Google Drive (ຮອງຮັບ HEIC ຈາກ iPhone) ຂຶ້ນເທິງຝາຜ່ານ Google Apps Script ແລະ GitHub Action',
+                        'ມຸມມອງລາຍເດືອນ ພ້ອມປະຕິທິນວັນທີ່ໄດ້ແຕ້ມ',
+                        'ເບິ່ງຮູບຂະໜາດເຕັມ ແລະຊູມໄດ້',
+                        'ແຜນພູມກິດຈະກຳແບບ GitHub',
                     ],
                 },
             ],
