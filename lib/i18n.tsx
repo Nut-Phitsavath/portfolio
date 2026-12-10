@@ -10,13 +10,13 @@ const translations = {
         hero: {
             eyebrow: 'Junior Software Developer',
             paragraph:
-                "A junior software developer with a strong interest in business and technology. I build web and mobile apps with React, Next.js and Flutter, and I'm eager to keep learning in a collaborative team.",
+                "A junior software developer with an interest in business and technology. I build web and mobile apps with React, Next.js and Flutter, and I'm eager to keep learning in a collaborative team.",
             ctaWork: 'View my work',
             ctaContact: 'Get in touch',
             facts: [
                 { label: 'Focus', value: 'Web & mobile apps' },
                 { label: 'Stack', value: 'React, Flutter, TypeScript' },
-                { label: 'Status', value: 'Open to junior roles' },
+                { label: 'Status', value: 'Open to new opportunities' },
             ],
         },
         about: {
@@ -178,7 +178,7 @@ const translations = {
             facts: [
                 { label: 'ຈຸດສຸມ', value: 'ແອັບເວັບ ແລະ ມືຖື' },
                 { label: 'ເທັກໂນໂລຢີ', value: 'React, Flutter, TypeScript' },
-                { label: 'ສະຖານະ', value: 'ເປີດຮັບຕຳແໜ່ງລະດັບຈູເນຍ' },
+                { label: 'ສະຖານະ', value: 'ເປີດຮັບໂອກາດໃໝ່' },
             ],
         },
         about: {

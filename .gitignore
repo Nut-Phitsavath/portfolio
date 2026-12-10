@@ -51,3 +51,7 @@ next-env.d.ts
 
 # local cache of the impeccable design check
 .impeccable/hook.cache.json
+
+# impeccable live-mode session files (keep the config)
+.impeccable/live/*
+!.impeccable/live/config.json
