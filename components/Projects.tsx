@@ -39,6 +39,10 @@ const projectMeta = [
         liveUrl: "https://sketch-wall.pages.dev",
         githubUrl: "https://github.com/Nut-Phitsavath/sketch-wall",
     },
+    {
+        techStack: ["HTML", "CSS", "JavaScript", "Cloudflare Pages"],
+        liveUrl: "https://vendieforyou.pages.dev",
+    },
 ];
 
 // Game journal labels, shown beside the plain translated title in every language.
