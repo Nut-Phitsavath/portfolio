@@ -145,6 +145,19 @@ const translations = {
                         'GitHub-style activity chart',
                     ],
                 },
+                {
+                    title: 'Vendieforyou',
+                    group: 'personal',
+                    status: 'Side project · Live',
+                    description:
+                        'A one-page portfolio for a video creator who shoots and edits short videos for TikTok, Reels and Facebook. Shows the service packages, past work and a way to get in touch. Hosted free on Cloudflare Pages.',
+                    features: [
+                        'Service packages laid out as cards',
+                        'Work samples with video, swipeable on phones',
+                        'Separate phone, tablet and desktop layouts',
+                        'Phone number opens a WhatsApp chat',
+                    ],
+                },
             ],
         },
         skills: {
@@ -305,6 +318,19 @@ const translations = {
                         'ມຸມມອງລາຍເດືອນ ພ້ອມປະຕິທິນວັນທີ່ໄດ້ແຕ້ມ',
                         'ເບິ່ງຮູບຂະໜາດເຕັມ ແລະຊູມໄດ້',
                         'ແຜນພູມກິດຈະກຳແບບ GitHub',
+                    ],
+                },
+                {
+                    title: 'Vendieforyou',
+                    group: 'personal',
+                    status: 'ໂຄງການສ່ວນຕົວ · ເປີດໃຊ້ແລ້ວ',
+                    description:
+                        'ເວັບໄຊທ໌ໜ້າດຽວສຳລັບຜູ້ສ້າງວິດີໂອ ທີ່ຖ່າຍ ແລະຕັດຕໍ່ວິດີໂອສັ້ນສຳລັບ TikTok, Reels ແລະ Facebook. ສະແດງແພັກເກັດບໍລິການ, ຜົນງານທີ່ຜ່ານມາ ແລະຊ່ອງທາງຕິດຕໍ່. ໂຮສຟຣີຢູ່ Cloudflare Pages.',
+                    features: [
+                        'ແພັກເກັດບໍລິການຈັດເປັນບັດ',
+                        'ຜົນງານພ້ອມວິດີໂອ ປັດເບິ່ງໄດ້ໃນໂທລະສັບ',
+                        'ໜ້າຈໍແຍກສຳລັບໂທລະສັບ, ແທັບເລັດ ແລະຄອມພິວເຕີ',
+                        'ກົດເບີໂທແລ້ວເປີດແຊັດ WhatsApp',
                     ],
                 },
             ],
