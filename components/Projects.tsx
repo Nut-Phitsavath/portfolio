@@ -6,6 +6,7 @@ import { Check, ExternalLink, Github, Square } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 import SheetHeader from './SheetHeader';
 import Decrypt from './Decrypt';
+import ProjectClip from './ProjectClip';
 
 const projectMeta = [
     {
@@ -26,21 +27,25 @@ const projectMeta = [
     },
     {
         techStack: ["JavaScript", "Node.js", "VS Code API", "React", "Source maps", "Chrome DevTools Protocol"],
+        clip: "element-to-claude",
         liveUrl: "https://marketplace.visualstudio.com/items?itemName=nut-phitsavath.element-to-claude",
         githubUrl: "https://github.com/Nut-Phitsavath/element-to-claude",
     },
     {
         techStack: ["HTML", "CSS", "JavaScript"],
+        clip: "typing-practice",
         liveUrl: "https://nut-phitsavath.github.io/typing-practice/",
         githubUrl: "https://github.com/Nut-Phitsavath/typing-practice",
     },
     {
         techStack: ["Vite", "TypeScript", "Three.js", "Google Apps Script", "GitHub Actions", "Cloudflare Pages"],
+        clip: "sketch-wall",
         liveUrl: "https://sketch-wall.pages.dev",
         githubUrl: "https://github.com/Nut-Phitsavath/sketch-wall",
     },
     {
         techStack: ["HTML", "CSS", "JavaScript", "Cloudflare Pages"],
+        clip: "vendieforyou",
         liveUrl: "https://vendieforyou.pages.dev",
     },
 ];
@@ -70,6 +75,8 @@ export default function Projects() {
             <h4 className="font-display font-bold uppercase text-3xl md:text-4xl tracking-tight mb-4 text-accent">
                 {project.title}
             </h4>
+
+            {project.clip && <ProjectClip name={project.clip} label={project.title} />}
 
             <p className="text-muted-foreground mb-6 leading-relaxed">
                 {project.description}
