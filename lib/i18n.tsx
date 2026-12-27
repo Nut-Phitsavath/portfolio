@@ -124,12 +124,12 @@ const translations = {
                     group: 'personal',
                     status: 'Public code',
                     description:
-                        "A Monkeytype-inspired typing trainer with adaptive difficulty, it tracks which words and characters trip you up and weights practice rounds toward your weak spots. Pure HTML/CSS/JS, no framework or build step.",
+                        "A typing trainer that looks and works like a retro typewriter. It tracks your speed and mistakes on every key, then builds practice around your weak spots. Pure HTML/CSS/JS, no framework or build step.",
                     features: [
-                        'Five modes: words, timed, and character/hand drills',
-                        'Adaptive weighting repeats your weak words and keys',
-                        'Live WPM, accuracy, and consistency stats',
-                        'On-screen keyboard with finger-position highlighting',
+                        'Eleven modes, including timed rounds, famous quotes, your own text, numbers and symbols',
+                        'Lessons built around your three weakest keys',
+                        'Race a marker that moves at your best speed',
+                        'Speed chart and key map, with progress you can save to a file and load back',
                     ],
                 },
                 {
@@ -299,12 +299,12 @@ const translations = {
                     group: 'personal',
                     status: 'ໂຄ້ດເປີດເຜີຍ',
                     description:
-                        'ໂປຣແກຣມຝຶກພິມທີ່ໄດ້ແຮງບັນດານໃຈຈາກ Monkeytype ພ້ອມລະດັບຄວາມຍາກແບບປັບຕົວໄດ້, ມັນຕິດຕາມຄຳແລະຕົວອັກສອນທີ່ເຮັດໃຫ້ທ່ານພິມຜິດ ແລະປັບນ້ຳໜັກຮອບການຝຶກໄປສູ່ຈຸດອ່ອນຂອງທ່ານ. ໃຊ້ພຽງແຕ່ HTML/CSS/JS ລ້ວນໆ, ບໍ່ມີເຟຣມເວີກຫຼືຂັ້ນຕອນການ build.',
+                        'ໂປຣແກຣມຝຶກພິມທີ່ມີໜ້າຕາ ແລະການໃຊ້ງານຄືກັບເຄື່ອງພິມດີດແບບເກົ່າ. ມັນຕິດຕາມຄວາມໄວ ແລະການພິມຜິດຂອງທຸກປຸ່ມ ແລ້ວສ້າງແບບຝຶກຕາມຈຸດອ່ອນຂອງທ່ານ. ໃຊ້ພຽງແຕ່ HTML/CSS/JS ລ້ວນໆ, ບໍ່ມີເຟຣມເວີກຫຼືຂັ້ນຕອນການ build.',
                     features: [
-                        '5 ໂໝດ: ຄຳສັບ, ຈັບເວລາ, ແລະຝຶກຕົວອັກສອນ/ນິ້ວມື',
-                        'ການປັບນ້ຳໜັກອັດຕະໂນມັດເພື່ອຝຶກຊ້ຳຄຳ ແລະປຸ່ມທີ່ທ່ານອ່ອນ',
-                        'ສະຖິຕິ WPM, ຄວາມແມ່ນຍຳ, ແລະຄວາມສະໝ່ຳສະເໝີແບບສົດ',
-                        'ແປ້ນພິມເທິງໜ້າຈໍພ້ອມການເນັ້ນຕຳແໜ່ງນິ້ວມື',
+                        '11 ໂໝດ ລວມທັງຈັບເວລາ, ຄຳຄົມທີ່ມີຊື່ສຽງ, ຂໍ້ຄວາມຂອງທ່ານເອງ, ຕົວເລກ ແລະສັນຍາລັກ',
+                        'ບົດຝຶກທີ່ສ້າງຈາກ 3 ປຸ່ມທີ່ທ່ານອ່ອນທີ່ສຸດ',
+                        'ແຂ່ງກັບຕົວຊີ້ທີ່ແລ່ນຕາມຄວາມໄວດີທີ່ສຸດຂອງທ່ານ',
+                        'ແຜນພູມຄວາມໄວ ແລະແຜນທີ່ປຸ່ມ ພ້ອມບັນທຶກຄວາມຄືບໜ້າເປັນໄຟລ໌ ແລະໂຫຼດກັບຄືນໄດ້',
                     ],
                 },
                 {
