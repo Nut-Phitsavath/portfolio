@@ -107,6 +107,19 @@ const translations = {
                     ],
                 },
                 {
+                    title: 'Vendieforyou',
+                    group: 'personal',
+                    status: 'Built for a real client · Live',
+                    description:
+                        'A one-page portfolio I built for a freelance video creator who shoots and edits short videos for TikTok, Reels and Facebook. She uses it to find side work, and clients have contacted and hired her through it. It shows her service packages, past work and a way to get in touch.',
+                    features: [
+                        'Service packages laid out as cards',
+                        'Work samples with video, swipeable on phones',
+                        'Separate phone, tablet and desktop layouts',
+                        'Phone number opens a WhatsApp chat',
+                    ],
+                },
+                {
                     title: 'Touchup',
                     group: 'personal',
                     status: 'Personal project · On the VS Code Marketplace',
@@ -144,19 +157,6 @@ const translations = {
                         'Month view with a calendar of drawing days',
                         'Full-size viewer with zoom',
                         'GitHub-style activity chart',
-                    ],
-                },
-                {
-                    title: 'Vendieforyou',
-                    group: 'personal',
-                    status: 'Side project · Live',
-                    description:
-                        'A one-page portfolio for a video creator who shoots and edits short videos for TikTok, Reels and Facebook. Shows the service packages, past work and a way to get in touch. Hosted free on Cloudflare Pages.',
-                    features: [
-                        'Service packages laid out as cards',
-                        'Work samples with video, swipeable on phones',
-                        'Separate phone, tablet and desktop layouts',
-                        'Phone number opens a WhatsApp chat',
                     ],
                 },
             ],
@@ -283,6 +283,19 @@ const translations = {
                     ],
                 },
                 {
+                    title: 'Vendieforyou',
+                    group: 'personal',
+                    status: 'ສ້າງໃຫ້ລູກຄ້າຕົວຈິງ · ເປີດໃຊ້ແລ້ວ',
+                    description:
+                        'ເວັບໄຊທ໌ໜ້າດຽວທີ່ຂ້ອຍສ້າງໃຫ້ຜູ້ສ້າງວິດີໂອອິດສະຫຼະ ທີ່ຖ່າຍ ແລະຕັດຕໍ່ວິດີໂອສັ້ນສຳລັບ TikTok, Reels ແລະ Facebook. ລາວໃຊ້ເວັບນີ້ຫາວຽກເສີມ ແລະມີລູກຄ້າຕິດຕໍ່ ແລະຈ້າງວຽກຜ່ານເວັບນີ້ແລ້ວ. ສະແດງແພັກເກັດບໍລິການ, ຜົນງານທີ່ຜ່ານມາ ແລະຊ່ອງທາງຕິດຕໍ່.',
+                    features: [
+                        'ແພັກເກັດບໍລິການຈັດເປັນບັດ',
+                        'ຜົນງານພ້ອມວິດີໂອ ປັດເບິ່ງໄດ້ໃນໂທລະສັບ',
+                        'ໜ້າຈໍແຍກສຳລັບໂທລະສັບ, ແທັບເລັດ ແລະຄອມພິວເຕີ',
+                        'ກົດເບີໂທແລ້ວເປີດແຊັດ WhatsApp',
+                    ],
+                },
+                {
                     title: 'Touchup',
                     group: 'personal',
                     status: 'ໂຄງການສ່ວນຕົວ · ຢູ່ໃນ VS Code Marketplace',
@@ -320,19 +333,6 @@ const translations = {
                         'ມຸມມອງລາຍເດືອນ ພ້ອມປະຕິທິນວັນທີ່ໄດ້ແຕ້ມ',
                         'ເບິ່ງຮູບຂະໜາດເຕັມ ແລະຊູມໄດ້',
                         'ແຜນພູມກິດຈະກຳແບບ GitHub',
-                    ],
-                },
-                {
-                    title: 'Vendieforyou',
-                    group: 'personal',
-                    status: 'ໂຄງການສ່ວນຕົວ · ເປີດໃຊ້ແລ້ວ',
-                    description:
-                        'ເວັບໄຊທ໌ໜ້າດຽວສຳລັບຜູ້ສ້າງວິດີໂອ ທີ່ຖ່າຍ ແລະຕັດຕໍ່ວິດີໂອສັ້ນສຳລັບ TikTok, Reels ແລະ Facebook. ສະແດງແພັກເກັດບໍລິການ, ຜົນງານທີ່ຜ່ານມາ ແລະຊ່ອງທາງຕິດຕໍ່. ໂຮສຟຣີຢູ່ Cloudflare Pages.',
-                    features: [
-                        'ແພັກເກັດບໍລິການຈັດເປັນບັດ',
-                        'ຜົນງານພ້ອມວິດີໂອ ປັດເບິ່ງໄດ້ໃນໂທລະສັບ',
-                        'ໜ້າຈໍແຍກສຳລັບໂທລະສັບ, ແທັບເລັດ ແລະຄອມພິວເຕີ',
-                        'ກົດເບີໂທແລ້ວເປີດແຊັດ WhatsApp',
                     ],
                 },
             ],
