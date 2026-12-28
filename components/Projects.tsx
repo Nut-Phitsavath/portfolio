@@ -26,6 +26,11 @@ const projectMeta = [
         techStack: ["Next.js", "TypeScript", "Prisma", "SQLite"],
     },
     {
+        techStack: ["HTML", "CSS", "JavaScript", "Cloudflare Pages"],
+        clip: "vendieforyou",
+        liveUrl: "https://vendieforyou.pages.dev",
+    },
+    {
         techStack: ["JavaScript", "Node.js", "VS Code API", "React", "Source maps", "Chrome DevTools Protocol"],
         clip: "touchup",
         // The Marketplace id keeps the old name, Element to Claude
@@ -43,11 +48,6 @@ const projectMeta = [
         clip: "sketch-wall",
         liveUrl: "https://sketch-wall.pages.dev",
         githubUrl: "https://github.com/Nut-Phitsavath/sketch-wall",
-    },
-    {
-        techStack: ["HTML", "CSS", "JavaScript", "Cloudflare Pages"],
-        clip: "vendieforyou",
-        liveUrl: "https://vendieforyou.pages.dev",
     },
 ];
 
