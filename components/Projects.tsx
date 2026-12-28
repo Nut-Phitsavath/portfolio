@@ -27,9 +27,10 @@ const projectMeta = [
     },
     {
         techStack: ["JavaScript", "Node.js", "VS Code API", "React", "Source maps", "Chrome DevTools Protocol"],
-        clip: "element-to-claude",
+        clip: "touchup",
+        // The Marketplace id keeps the old name, Element to Claude
         liveUrl: "https://marketplace.visualstudio.com/items?itemName=nut-phitsavath.element-to-claude",
-        githubUrl: "https://github.com/Nut-Phitsavath/element-to-claude",
+        githubUrl: "https://github.com/Nut-Phitsavath/touchup",
     },
     {
         techStack: ["HTML", "CSS", "JavaScript"],
