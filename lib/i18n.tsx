@@ -120,6 +120,19 @@ const translations = {
                     ],
                 },
                 {
+                    title: 'Heart Bead',
+                    group: 'personal',
+                    status: 'Concept demo · Live',
+                    description:
+                        'A 3D bracelet and necklace designer for a handmade bead shop. You pick beads, thread them on a sunny table and see the piece before it is made. It is a remake of an earlier Flutter app and now runs entirely in the browser.',
+                    features: [
+                        '12 bead shapes in pearl, clear and solid finishes, modelled in Blender',
+                        'Drag beads to reorder them, turn and zoom the table',
+                        'PDF order sheet with the picture, bead list and threading order',
+                        'English, Lao, Thai and Chinese',
+                    ],
+                },
+                {
                     title: 'Touchup',
                     group: 'personal',
                     status: 'Personal project · On the VS Code Marketplace',
@@ -293,6 +306,19 @@ const translations = {
                         'ຜົນງານພ້ອມວິດີໂອ ປັດເບິ່ງໄດ້ໃນໂທລະສັບ',
                         'ໜ້າຈໍແຍກສຳລັບໂທລະສັບ, ແທັບເລັດ ແລະຄອມພິວເຕີ',
                         'ກົດເບີໂທແລ້ວເປີດແຊັດ WhatsApp',
+                    ],
+                },
+                {
+                    title: 'Heart Bead',
+                    group: 'personal',
+                    status: 'ແບບທົດລອງ · ເປີດໃຊ້ແລ້ວ',
+                    description:
+                        'ເວັບອອກແບບສາຍແຂນ ແລະສາຍຄໍແບບ 3D ສຳລັບຮ້ານລູກປັດເຮັດມື. ເລືອກລູກປັດ, ຮ້ອຍເທິງໂຕະ ແລະເບິ່ງຊິ້ນງານກ່ອນເຮັດຈິງ. ສ້າງຄືນໃໝ່ຈາກແອັບ Flutter ໂຕເກົ່າ ແລະດຽວນີ້ເຮັດວຽກໃນບຣາວເຊີທັງໝົດ.',
+                    features: [
+                        'ລູກປັດ 12 ຮູບຊົງ ແບບໄຂ່ມຸກ, ໃສ ແລະທຶບ ສ້າງດ້ວຍ Blender',
+                        'ລາກລູກປັດເພື່ອຈັດລຳດັບ, ໝຸນ ແລະຊູມໂຕະໄດ້',
+                        'ໃບສັ່ງເຮັດແບບ PDF ພ້ອມຮູບ, ລາຍການລູກປັດ ແລະລຳດັບການຮ້ອຍ',
+                        'ພາສາອັງກິດ, ລາວ, ໄທ ແລະຈີນ',
                     ],
                 },
                 {
