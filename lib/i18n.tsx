@@ -127,8 +127,8 @@ const translations = {
                         'A 3D bracelet and necklace designer for a handmade bead shop. You pick beads, thread them on a sunny table and see the piece before it is made. It is a remake of an earlier Flutter app and now runs entirely in the browser.',
                     features: [
                         '12 bead shapes in pearl, clear and solid finishes, modelled in Blender',
-                        'Drag beads to reorder them, turn and zoom the table',
-                        'PDF order sheet with the picture, bead list and threading order',
+                        'Tap a bead to change it, drag it to a new spot, turn and zoom the table',
+                        'PDF order sheet that tells the shop which beads to pick and what order to thread them in',
                         'English, Lao, Thai and Chinese',
                     ],
                 },
@@ -316,8 +316,8 @@ const translations = {
                         'ເວັບອອກແບບສາຍແຂນ ແລະສາຍຄໍແບບ 3D ສຳລັບຮ້ານລູກປັດເຮັດມື. ເລືອກລູກປັດ, ຮ້ອຍເທິງໂຕະ ແລະເບິ່ງຊິ້ນງານກ່ອນເຮັດຈິງ. ສ້າງຄືນໃໝ່ຈາກແອັບ Flutter ໂຕເກົ່າ ແລະດຽວນີ້ເຮັດວຽກໃນບຣາວເຊີທັງໝົດ.',
                     features: [
                         'ລູກປັດ 12 ຮູບຊົງ ແບບໄຂ່ມຸກ, ໃສ ແລະທຶບ ສ້າງດ້ວຍ Blender',
-                        'ລາກລູກປັດເພື່ອຈັດລຳດັບ, ໝຸນ ແລະຊູມໂຕະໄດ້',
-                        'ໃບສັ່ງເຮັດແບບ PDF ພ້ອມຮູບ, ລາຍການລູກປັດ ແລະລຳດັບການຮ້ອຍ',
+                        'ແຕະລູກປັດເພື່ອປ່ຽນ, ລາກໄປບ່ອນໃໝ່, ໝຸນ ແລະຊູມໂຕະໄດ້',
+                        'ໃບສັ່ງເຮັດແບບ PDF ບອກຮ້ານວ່າຕ້ອງຢິບລູກປັດໃດ ແລະຮ້ອຍຕາມລຳດັບໃດ',
                         'ພາສາອັງກິດ, ລາວ, ໄທ ແລະຈີນ',
                     ],
                 },
