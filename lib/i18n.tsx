@@ -37,7 +37,6 @@ const translations = {
             viewCode: 'View code',
             groups: [
                 { id: 'shipped', title: 'Shipped to real users' },
-                { id: 'pending', title: 'Built, next step pending' },
                 { id: 'building', title: 'In progress' },
                 { id: 'personal', title: 'Personal' },
             ],
@@ -82,8 +81,8 @@ const translations = {
                 },
                 {
                     title: 'Bar & VIP Club POS',
-                    group: 'pending',
-                    status: "Work project · Waiting on the client's next phase",
+                    group: 'shipped',
+                    status: 'Work project · In use',
                     description:
                         "A till for a bar and VIP club, built from the owner's 26 requirements. It started from an existing cafe POS and was reworked around tables, rooms, and shifts. One server on the till machine, with other devices connecting over the local network.",
                     features: [
@@ -226,7 +225,6 @@ const translations = {
             viewCode: 'ເບິ່ງໂຄ້ດ',
             groups: [
                 { id: 'shipped', title: 'ສົ່ງມອບໃຫ້ຜູ້ໃຊ້ຈິງແລ້ວ' },
-                { id: 'pending', title: 'ສ້າງແລ້ວ, ລໍຖ້າຂັ້ນຕອນຕໍ່ໄປ' },
                 { id: 'building', title: 'ກຳລັງພັດທະນາ' },
                 { id: 'personal', title: 'ສ່ວນຕົວ' },
             ],
@@ -271,8 +269,8 @@ const translations = {
                 },
                 {
                     title: 'ລະບົບ POS ສຳລັບບາ ແລະ VIP ຄລັບ',
-                    group: 'pending',
-                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ລໍຖ້າວຽກໄລຍະຕໍ່ໄປຈາກລູກຄ້າ',
+                    group: 'shipped',
+                    status: 'ໂຄງການຈາກບ່ອນເຮັດວຽກ · ໃຊ້ງານຢູ່',
                     description:
                         'ລະບົບ POS ສຳລັບບາ ແລະ VIP ຄລັບ ສ້າງຕາມຄວາມຕ້ອງການ 26 ຂໍ້ຂອງເຈົ້າຂອງຮ້ານ. ເລີ່ມຈາກລະບົບ POS ຮ້ານກາເຟທີ່ມີຢູ່ ແລ້ວປັບໃໝ່ໃຫ້ເໝາະກັບໂຕະ, ຫ້ອງ ແລະກະການເຮັດວຽກ. ເຊີບເວີດຽວຢູ່ເຄື່ອງແຄັດເຊຍ ແລະອຸປະກອນອື່ນເຊື່ອມຕໍ່ຜ່ານເຄືອຂ່າຍພາຍໃນ.',
                     features: [
