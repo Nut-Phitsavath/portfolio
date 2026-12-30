@@ -132,6 +132,19 @@ const translations = {
                     ],
                 },
                 {
+                    title: 'Gachapon',
+                    group: 'personal',
+                    status: 'Personal project · Live',
+                    description:
+                        'An old capsule machine, forgotten in a ruin, in 3D. Put in a coin, turn the handle and open the capsule to see which figure you got. The figures are fan art of game and manga weapons that I modelled in Blender.',
+                    features: [
+                        'No buttons on the main screen: tap the coin, drag the handle, tap the capsule',
+                        'A tin box keeps the figures you find, to turn and zoom in 3D',
+                        "Weather follows the month in Vientiane, and the light follows the city's sunrise and sunset",
+                        'One command bakes a Blender model and adds it to the machine',
+                    ],
+                },
+                {
                     title: 'Touchup',
                     group: 'personal',
                     status: 'Personal project · On the VS Code Marketplace',
@@ -317,6 +330,19 @@ const translations = {
                         'ແຕະລູກປັດເພື່ອປ່ຽນ, ລາກໄປບ່ອນໃໝ່, ໝຸນ ແລະຊູມໂຕະໄດ້',
                         'ໃບສັ່ງເຮັດແບບ PDF ບອກຮ້ານວ່າຕ້ອງຢິບລູກປັດໃດ ແລະຮ້ອຍຕາມລຳດັບໃດ',
                         'ພາສາອັງກິດ, ລາວ, ໄທ ແລະຈີນ',
+                    ],
+                },
+                {
+                    title: 'Gachapon',
+                    group: 'personal',
+                    status: 'ໂຄງການສ່ວນຕົວ · ເປີດໃຊ້ແລ້ວ',
+                    description:
+                        'ຕູ້ໝຸນແຄັບຊູນເກົ່າແບບ 3D ທີ່ຖືກລືມໄວ້ໃນຊາກຕຶກ. ຢອດຫຼຽນ, ໝຸນມືຈັບ ແລະເປີດແຄັບຊູນເບິ່ງວ່າໄດ້ໂມເດວໃດ. ໂມເດວເປັນອາວຸດຈາກເກມ ແລະມັງງະ ທີ່ຂ້ອຍສ້າງເອງດ້ວຍ Blender ແບບແຟນອາດ.',
+                    features: [
+                        'ບໍ່ມີປຸ່ມໃນໜ້າຫຼັກ: ແຕະຫຼຽນ, ລາກມືຈັບ, ແຕະແຄັບຊູນ',
+                        'ກ່ອງເຫຼັກເກັບໂມເດວທີ່ພົບແລ້ວ ໝຸນ ແລະຊູມເບິ່ງແບບ 3D ໄດ້',
+                        'ອາກາດປ່ຽນຕາມເດືອນຂອງວຽງຈັນ ແລະແສງປ່ຽນຕາມເວລາຕາເວັນຂຶ້ນ ແລະຕົກ',
+                        'ໃຊ້ຄຳສັ່ງດຽວເພື່ອເພີ່ມໂມເດວຈາກ Blender ເຂົ້າໃນຕູ້',
                     ],
                 },
                 {
