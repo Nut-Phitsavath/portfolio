@@ -10,20 +10,20 @@ const translations = {
         hero: {
             eyebrow: 'Junior Software Developer',
             paragraph:
-                "A junior software developer with an interest in business and technology. I build web and mobile apps with React, Next.js and Flutter, and I'm eager to keep learning in a collaborative team.",
+                "A junior software developer with an interest in business and technology. I build web apps that people use in their daily work, mostly with React, Next.js and TypeScript.",
             ctaWork: 'View my work',
             ctaContact: 'Get in touch',
             facts: [
-                { label: 'Focus', value: 'Web & mobile apps' },
-                { label: 'Stack', value: 'React, Flutter, TypeScript' },
+                { label: 'Focus', value: 'Web apps' },
+                { label: 'Stack', value: 'React, Next.js, TypeScript' },
                 { label: 'Status', value: 'Open to new opportunities' },
             ],
         },
         about: {
             eyebrow: 'About',
-            lead: 'A business graduate turned developer, eager to apply problem-solving skills and open to opportunities that offer personal and professional growth.',
+            lead: 'A business graduate turned developer. I like to understand how the work is done first, then build something simple enough to use every day.',
             focusAreas: [
-                { title: 'Mobile & web', description: 'Cross-platform apps with Flutter and React / React Native.' },
+                { title: 'Web apps', description: 'Full web apps with Next.js, TypeScript, and Prisma.' },
                 { title: 'Data & databases', description: 'SQL database design, data mining, and analysis.' },
                 { title: 'Frontend', description: 'Responsive interfaces with React, Next.js, and TypeScript.' },
             ],
@@ -211,20 +211,20 @@ const translations = {
         hero: {
             eyebrow: 'ນັກພັດທະນາຊອບແວລະດັບຈູເນຍ',
             paragraph:
-                'ນັກພັດທະນາຊອບແວລະດັບຈູເນຍ ທີ່ມີຄວາມສົນໃຈດ້ານທຸລະກິດ ແລະເທັກໂນໂລຢີ. ຂ້ອຍພັດທະນາແອັບເວັບ ແລະມືຖືດ້ວຍ React, Next.js ແລະ Flutter, ແລະພ້ອມຮຽນຮູ້ຕໍ່ໄປໃນທີມທີ່ເຮັດວຽກຮ່ວມກັນ.',
+                'ນັກພັດທະນາຊອບແວລະດັບຈູເນຍ ທີ່ມີຄວາມສົນໃຈດ້ານທຸລະກິດ ແລະເທັກໂນໂລຢີ. ຂ້ອຍພັດທະນາແອັບເວັບທີ່ຜູ້ຄົນໃຊ້ໃນວຽກປະຈຳວັນ, ສ່ວນໃຫຍ່ດ້ວຍ React, Next.js ແລະ TypeScript.',
             ctaWork: 'ເບິ່ງຜົນງານຂອງຂ້ອຍ',
             ctaContact: 'ຕິດຕໍ່ຂ້ອຍ',
             facts: [
-                { label: 'ຈຸດສຸມ', value: 'ແອັບເວັບ ແລະ ມືຖື' },
-                { label: 'ເທັກໂນໂລຢີ', value: 'React, Flutter, TypeScript' },
+                { label: 'ຈຸດສຸມ', value: 'ແອັບເວັບ' },
+                { label: 'ເທັກໂນໂລຢີ', value: 'React, Next.js, TypeScript' },
                 { label: 'ສະຖານະ', value: 'ເປີດຮັບໂອກາດໃໝ່' },
             ],
         },
         about: {
             eyebrow: 'ກ່ຽວກັບ',
-            lead: 'ຈົບການສຶກສາດ້ານທຸລະກິດ ແລະປ່ຽນມາເປັນນັກພັດທະນາ, ພ້ອມນຳໃຊ້ທັກສະການແກ້ໄຂບັນຫາ ແລະເປີດຮັບໂອກາດທີ່ຊ່ວຍໃຫ້ເຕີບໂຕທັງດ້ານສ່ວນຕົວ ແລະວິຊາຊີບ.',
+            lead: 'ຈົບການສຶກສາດ້ານທຸລະກິດ ແລະປ່ຽນມາເປັນນັກພັດທະນາ. ຂ້ອຍມັກເຂົ້າໃຈວິທີເຮັດວຽກກ່ອນ ແລ້ວຈຶ່ງສ້າງສິ່ງທີ່ໃຊ້ງ່າຍໃນທຸກມື້.',
             focusAreas: [
-                { title: 'ມືຖື ແລະ ເວັບ', description: 'ແອັບຂ້າມແພລດຟອມດ້ວຍ Flutter ແລະ React / React Native.' },
+                { title: 'ແອັບເວັບ', description: 'ແອັບເວັບຄົບວົງຈອນດ້ວຍ Next.js, TypeScript ແລະ Prisma.' },
                 { title: 'ຂໍ້ມູນ ແລະ ຖານຂໍ້ມູນ', description: 'ການອອກແບບຖານຂໍ້ມູນ SQL, ການຂຸດຄົ້ນຂໍ້ມູນ, ແລະການວິເຄາະ.' },
                 { title: 'Frontend', description: 'ອິນເຕີເຟດທີ່ຕອບສະໜອງດ້ວຍ React, Next.js, ແລະ TypeScript.' },
             ],

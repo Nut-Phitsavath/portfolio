@@ -1,6 +1,6 @@
 # Portfolio Website
 
-Welcome to my personal portfolio website! This project showcases my skills, projects, and professional background as an aspiring software developer.
+My portfolio site: work projects, personal projects and a resume, in English and Lao.
 
 ## Live Demo
 [View Live Site](https://nut-phitsavath.github.io/portfolio)
@@ -18,11 +18,11 @@ Built with modern web technologies:
 
 ## Features
 
-- **Responsive Design**: Fully optimized for mobile, tablet, and desktop views.
-- **Modern UI/UX**: Ink-sketchbook aesthetic with hand-drawn accents and smooth transitions.
-- **Dark Theme**: Single fixed dark theme, no light mode.
-- **Performance**: Static site generation (SSG) for lightning-fast load times.
-- **SEO Optimized**: Metatags and semantic HTML structure.
+- English and Lao, switched from the navigation bar
+- Projects laid out like a game's quest journal, with short clips of the personal ones
+- One dark, Cyberpunk-style theme
+- Exported as static files, so it needs no server
+- Resume source in `resume/resume.html`, printed to `public/resume.pdf`
 
 ## Getting Started
 
