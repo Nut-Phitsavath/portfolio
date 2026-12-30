@@ -1,0 +1,123 @@
+<!doctype html>
+<!-- Print to public/resume.pdf: A4, no margins, background graphics on. Must stay on one page. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nattaphonh Phitsavath - Junior Software Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=block">
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 210mm; font: 9.7pt/1.33 Carlito, Calibri, sans-serif; color: #444; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: inherit; text-decoration: none; }
+header { background: #1f3a5f; color: #fff; padding: 7.5mm 16mm 6mm; }
+h1 { font-size: 25pt; line-height: 1.1; letter-spacing: .04em; }
+header p { font-size: 12pt; letter-spacing: .04em; color: #d5deea; margin-top: 1mm; }
+.contact { background: #e8edf4; padding: 3mm 16mm; display: grid; grid-template-columns: auto auto auto; justify-content: space-between; gap: 1mm 8mm; }
+main { padding: 0 16mm; }
+h2 { display: flex; align-items: center; gap: 3mm; margin: 3.6mm 0 1.6mm; color: #1f3a5f; font-size: 11pt; letter-spacing: .1em; text-transform: uppercase; }
+h2::after { content: ""; flex: 1; border-top: 1.5pt solid #1f3a5f; }
+.role { display: flex; justify-content: space-between; margin: 1.6mm 0 1mm; }
+.role b { font-size: 11pt; color: #1a1a1a; }
+.job { border-left: 2pt solid #e8edf4; padding-left: 3mm; margin-bottom: 1.5mm; }
+h3 { font-size: 10pt; color: #1a1a1a; }
+h3 i { font-weight: 400; }
+.stack { font-style: italic; font-size: 9.3pt; }
+ul { padding-left: 4.5mm; }
+li::marker { color: #1f3a5f; }
+dl { display: grid; grid-template-columns: 40mm 1fr; gap: .5mm 0; }
+dl.lang { grid-template-columns: 40mm 1fr 40mm 1fr; }
+dt { font-weight: 700; color: #1a1a1a; }
+</style>
+</head>
+<body>
+<header>
+  <h1>NATTAPHONH PHITSAVATH</h1>
+  <p>Junior Software Developer</p>
+</header>
+<div class="contact">
+  <a href="mailto:n.phitsavath@gmail.com">n.phitsavath@gmail.com</a>
+  <span>+856 20 9625 8595</span>
+  <span>Nationality: Lao</span>
+  <a href="https://nut-phitsavath.github.io/portfolio/">nut-phitsavath.github.io/portfolio</a>
+  <a href="https://github.com/Nut-Phitsavath">github.com/Nut-Phitsavath</a>
+  <a href="https://www.linkedin.com/in/nattaphonh-phitsavath-68149b353/">linkedin.com/in/nattaphonh-phitsavath-68149b353</a>
+</div>
+<main>
+  <h2>Profile</h2>
+  <p>A junior software developer with a strong interest in business and technology. I build web apps that people use in their daily work, and I like to understand how the work is done before I start building. Open to junior developer roles.</p>
+
+  <h2>Experience</h2>
+  <div class="role"><b>Junior Software Developer</b><span>May 2026 – Present</span></div>
+  <div class="job">
+    <h3>Bar &amp; VIP Club POS <i>(in use)</i></h3>
+    <p class="stack">Next.js, TypeScript, Prisma, SQLite</p>
+    <ul>
+      <li>Reworked an existing cafe POS around tables, rooms and shifts, from the owner's 26 requirements.</li>
+      <li>Floor plan with live table states, split bills, several payment methods on one bill, and bank or OnePay QR.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Hotel Management System <i>(in progress)</i></h3>
+    <p class="stack">Next.js, TypeScript, Prisma, SQLite</p>
+    <ul>
+      <li>Bookings that cannot sell the same room twice, check-in and check-out, bills, and housekeeping on staff phones.</li>
+      <li>Runs on the front-desk computer, so the desk keeps working when the internet is down.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Bottle-Cap Code Giveaway <i>(used by real customers, campaign finished)</i></h3>
+    <p class="stack">Next.js, TypeScript, TanStack Query, Python, FastAPI, OpenCV, PaddleOCR, Docker</p>
+    <ul>
+      <li>Led the customer-facing web app: OTP sign-in, code submission, leaderboard and reward redemption.</li>
+      <li>Wrote the API contract and a mock API so the frontend was ready before the backend.</li>
+      <li>Improved the cap-reading OCR by picking the sharpest frames and voting on each character across them, and built a set of hard real caps to measure accuracy against.</li>
+    </ul>
+  </div>
+
+  <div class="role"><b>Freelance Developer</b><span>Jun 2026 – Nov 2026</span></div>
+  <div class="job">
+    <h3>Cafe POS <i>(improvements to a system in use)</i></h3>
+    <p class="stack">Next.js, TypeScript, Prisma, SQLite</p>
+    <ul>
+      <li>Fixed money handling: the server now recomputes prices, promotions, points and tax instead of trusting the till screen.</li>
+      <li>Made updates safe for the live till, with backups and an update package that cannot overwrite the cafe's real data.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Logistics Company Website</h3>
+    <p class="stack">Next.js, TypeScript, Tailwind CSS</p>
+    <ul>
+      <li>Rebuilt the 16-page site from WordPress as static files, removing a paid theme licence, then handed it over.</li>
+    </ul>
+  </div>
+
+  <h2>Personal project</h2>
+  <div class="job">
+    <h3>Touchup <i>(on the VS Code Marketplace)</i></h3>
+    <p class="stack">JavaScript, Node.js, VS Code API, source maps, Chrome DevTools Protocol</p>
+    <ul>
+      <li>An extension for editing a local web page by clicking it, which saves the change to the right line of source code.</li>
+      <li>198 unit tests, plus end-to-end tests in headless Chrome on Vite, Next.js and plain HTML pages.</li>
+    </ul>
+  </div>
+
+  <h2>Skills</h2>
+  <dl>
+    <dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS, HTML &amp; CSS, React Native, Flutter (Dart)</dd>
+    <dt>Backend &amp; infra</dt><dd>Python, FastAPI, SQL, Prisma, Database design, Docker</dd>
+    <dt>Data &amp; tools</dt><dd>Excel, Tableau, Google Analytics, Git &amp; GitHub</dd>
+  </dl>
+
+  <h2>Education</h2>
+  <div class="role"><b>Assumption University, Suvarnabhumi, Thailand</b><span>2021 – 2025</span></div>
+  <div class="role" style="margin:0"><span>Bachelor of Business Administration in Digital Business Management</span><span>GPA 3.43</span></div>
+
+  <h2>Languages</h2>
+  <dl class="lang">
+    <dt>Lao</dt><dd>Native</dd><dt>English</dt><dd>Full professional proficiency</dd>
+    <dt>Thai</dt><dd>Fluent</dd><dt>Chinese</dt><dd>Basic</dd>
+  </dl>
+</main>
+</body>
+</html>

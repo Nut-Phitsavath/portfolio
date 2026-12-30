@@ -30,12 +30,12 @@ const notoSansLao = Noto_Sans_Lao({
 
 export const metadata: Metadata = {
   title: "Nattaphonh Phitsavath | Software Developer",
-  description: "Portfolio of Nattaphonh Phitsavath, a junior software developer building mobile and web applications with React, Flutter, and SQL-backed systems.",
+  description: "Portfolio of Nattaphonh Phitsavath, a junior software developer building web apps with React, Next.js, and TypeScript.",
   keywords: ["Software Developer", "React", "Flutter", "React Native", "Mobile Developer", "Web Developer", "SQL", "Portfolio", "Nattaphonh Phitsavath"],
   authors: [{ name: "Nattaphonh Phitsavath" }],
   openGraph: {
     title: "Nattaphonh Phitsavath | Software Developer",
-    description: "Portfolio of Nattaphonh Phitsavath, a junior software developer building mobile and web applications with React, Flutter, and SQL-backed systems.",
+    description: "Portfolio of Nattaphonh Phitsavath, a junior software developer building web apps with React, Next.js, and TypeScript.",
     type: "website",
   },
 };
