@@ -36,6 +36,11 @@ const projectMeta = [
         liveUrl: "https://heart-bead.n-phitsavath.workers.dev",
     },
     {
+        techStack: ["React", "TypeScript", "Three.js", "Motion", "Vite", "Blender", "Cloudflare"],
+        clip: "gachapon",
+        liveUrl: "https://gachapon.n-phitsavath.workers.dev",
+    },
+    {
         techStack: ["JavaScript", "Node.js", "VS Code API", "React", "Source maps", "Chrome DevTools Protocol"],
         clip: "touchup",
         // The Marketplace id keeps the old name, Element to Claude
