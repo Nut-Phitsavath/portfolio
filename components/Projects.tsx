@@ -59,7 +59,6 @@ const projectMeta = [
 // Game journal labels, shown beside the plain translated title in every language.
 const groupTags: Record<string, string> = {
     shipped: 'Completed jobs',
-    pending: 'On hold',
     building: 'Active gig',
     personal: 'Side job',
 };
