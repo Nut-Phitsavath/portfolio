@@ -8,25 +8,24 @@
 <style>
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { width: 210mm; font: 9.7pt/1.33 Carlito, Calibri, sans-serif; color: #444; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { width: 210mm; font: 10.2pt/1.45 Carlito, Calibri, sans-serif; color: #333; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 a { color: inherit; text-decoration: none; }
 header { background: #1f3a5f; color: #fff; padding: 7.5mm 16mm 6mm; }
 h1 { font-size: 25pt; line-height: 1.1; letter-spacing: .04em; }
 header p { font-size: 12pt; letter-spacing: .04em; color: #d5deea; margin-top: 1mm; }
-.contact { background: #e8edf4; padding: 3mm 16mm; display: grid; grid-template-columns: auto auto auto; justify-content: space-between; gap: 1mm 8mm; }
+.contact { background: #e8edf4; padding: 3mm 16mm; display: grid; grid-template-columns: auto auto auto; justify-content: space-between; gap: .5mm 5mm; white-space: nowrap; font-size: 9.8pt; color: #444; }
 main { padding: 0 16mm; }
-h2 { display: flex; align-items: center; gap: 3mm; margin: 3.6mm 0 1.6mm; color: #1f3a5f; font-size: 11pt; letter-spacing: .1em; text-transform: uppercase; }
-h2::after { content: ""; flex: 1; border-top: 1.5pt solid #1f3a5f; }
-.role { display: flex; justify-content: space-between; margin: 1.6mm 0 1mm; }
-.role b { font-size: 11pt; color: #1a1a1a; }
-.job { border-left: 2pt solid #e8edf4; padding-left: 3mm; margin-bottom: 1.5mm; }
-h3 { font-size: 10pt; color: #1a1a1a; }
-h3 i { font-weight: 400; }
-.stack { font-style: italic; font-size: 9.3pt; }
-ul { padding-left: 4.5mm; }
+h2 { margin: 6mm 0 2.7mm; padding-bottom: .8mm; border-bottom: .75pt solid #1f3a5f; color: #1f3a5f; font-size: 12pt; line-height: 1.2; }
+.role { display: flex; justify-content: space-between; align-items: baseline; }
+.role b { font-size: 11.5pt; color: #1a1a1a; }
+.job { display: grid; grid-template-columns: auto 1fr; column-gap: 5mm; align-items: baseline; margin-top: 3.2mm; }
+h3 { font-size: 11.5pt; color: #1f3a5f; }
+.stack { font-size: 9.5pt; color: #5c5c5c; text-align: right; }
+ul { grid-column: 1 / -1; padding-left: 4.5mm; }
+li { margin-top: .5mm; }
 li::marker { color: #1f3a5f; }
-dl { display: grid; grid-template-columns: 40mm 1fr; gap: .5mm 0; }
-dl.lang { grid-template-columns: 40mm 1fr 40mm 1fr; }
+dl { display: grid; grid-template-columns: 36mm 1fr; gap: .8mm 0; }
+dl.lang { grid-template-columns: 36mm 1fr 36mm 1fr; }
 dt { font-weight: 700; color: #1a1a1a; }
 </style>
 </head>
@@ -45,20 +44,19 @@ dt { font-weight: 700; color: #1a1a1a; }
 </div>
 <main>
   <h2>Profile</h2>
-  <p>A junior software developer with a strong interest in business and technology. I build web apps that people use in their daily work, and I like to understand how the work is done before I start building. Open to junior developer roles.</p>
+  <p>A junior software developer with a strong interest in business and technology. I build web apps that people use in their daily work, and I like to understand how the work is done before I start building.</p>
+
+  <h2>Skills</h2>
+  <dl>
+    <dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS, HTML &amp; CSS, React Native, Flutter, Dart</dd>
+    <dt>Backend &amp; infra</dt><dd>Python, FastAPI, SQL, Prisma, Database design, Docker</dd>
+    <dt>Data &amp; tools</dt><dd>Excel, Tableau, Google Analytics, Git &amp; GitHub</dd>
+  </dl>
 
   <h2>Experience</h2>
-  <div class="role"><b>Junior Software Developer</b><span>May 2026 – Present</span></div>
+  <div class="role"><b>Software Developer</b><span>May 2026 – Present</span></div>
   <div class="job">
-    <h3>Bar &amp; VIP Club POS <i>(in use)</i></h3>
-    <p class="stack">Next.js, TypeScript, Prisma, SQLite</p>
-    <ul>
-      <li>Reworked an existing cafe POS around tables, rooms and shifts, from the owner's 26 requirements.</li>
-      <li>Floor plan with live table states, split bills, several payment methods on one bill, and bank or OnePay QR.</li>
-    </ul>
-  </div>
-  <div class="job">
-    <h3>Bottle-Cap Code Giveaway <i>(used by real customers, campaign finished)</i></h3>
+    <h3>Bottle-Cap Code Giveaway</h3>
     <p class="stack">Next.js, TypeScript, TanStack Query, Python, FastAPI, OpenCV, PaddleOCR, Docker</p>
     <ul>
       <li>Led the customer-facing web app: OTP sign-in, code submission, leaderboard and reward redemption.</li>
@@ -66,10 +64,16 @@ dt { font-weight: 700; color: #1a1a1a; }
       <li>Improved the cap-reading OCR by picking the sharpest frames and voting on each character across them, and built a set of hard real caps to measure accuracy against.</li>
     </ul>
   </div>
-
-  <div class="role"><b>Freelance Developer</b><span>Jun 2026 – Nov 2026</span></div>
   <div class="job">
-    <h3>Cafe POS <i>(improvements to a system in use)</i></h3>
+    <h3>Bar &amp; VIP Club POS</h3>
+    <p class="stack">Next.js, TypeScript, Prisma, SQLite</p>
+    <ul>
+      <li>Reworked an existing cafe POS around tables, rooms and shifts, from the owner's 26 requirements.</li>
+      <li>Built a floor plan with live table states, split bills, several payment methods on one bill, and bank or OnePay QR.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Cafe POS</h3>
     <p class="stack">Next.js, TypeScript, Prisma, SQLite</p>
     <ul>
       <li>Fixed money handling: the server now recomputes prices, promotions, points and tax instead of trusting the till screen.</li>
@@ -83,13 +87,6 @@ dt { font-weight: 700; color: #1a1a1a; }
       <li>Rebuilt the 16-page site from WordPress as static files, removing a paid theme licence, then handed it over.</li>
     </ul>
   </div>
-
-  <h2>Skills</h2>
-  <dl>
-    <dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS, HTML &amp; CSS, React Native, Flutter (Dart)</dd>
-    <dt>Backend &amp; infra</dt><dd>Python, FastAPI, SQL, Prisma, Database design, Docker</dd>
-    <dt>Data &amp; tools</dt><dd>Excel, Tableau, Google Analytics, Git &amp; GitHub</dd>
-  </dl>
 
   <h2>Education</h2>
   <div class="role"><b>Assumption University, Suvarnabhumi, Thailand</b><span>2021 – 2025</span></div>
